@@ -105,6 +105,47 @@
         /* ---------- Mirror ball plugin teaser ---------- */
         .product-teaser { padding: 110px 0; }
         .blog-teaser .section-head { margin-bottom: 44px; }
+        .ai-grid { display: grid; gap: 50px; align-items: center; margin-bottom: 60px; }
+        @media (min-width: 960px) { .ai-grid { grid-template-columns: 1fr 1.05fr; gap: 70px; } }
+        .ai-grid > * { min-width: 0; }
+        .ai-grid .btn { max-width: 100%; white-space: normal; }
+        @media (max-width: 420px) { .ai-grid .btn { letter-spacing: .14em; padding-left: 22px; padding-right: 22px; } }
+        @media (max-width: 1379px) { .nav-links .nav-terms { display: none; } }
+        .ai-grid .section-head { margin-bottom: 0; }
+        @media (min-width: 960px) { .ai-grid .section-head { text-align: left; } .ai-grid .section-head .eyebrow { justify-content: flex-start; } .ai-grid .section-head::after { margin-left: 0; } }
+        .ai-grid .lead { margin-bottom: 32px; }
+        .ai-term { border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(180deg, rgba(18, 16, 12, .96), rgba(8, 7, 5, .96)); box-shadow: 0 40px 90px -40px rgba(201, 164, 92, .45); overflow: hidden; text-align: left; }
+        .ai-term-bar { display: flex; align-items: center; gap: 8px; padding: 13px 18px; border-bottom: 1px solid var(--line-soft); font-size: .66rem; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); }
+        .ai-term-bar i { width: 9px; height: 9px; border-radius: 50%; background: rgba(255, 255, 255, .12); }
+        .ai-term-bar i:nth-child(1) { background: var(--gold); }
+        .ai-term-bar span { margin-left: 8px; }
+        .ai-term-body { padding: 24px 22px 26px; font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; font-size: .86rem; line-height: 1.65; }
+        .ai-term-body p { margin: 0; }
+        .ai-term .ai-you { color: var(--ivory); padding-left: 1.4em; text-indent: -1.4em; margin-bottom: 18px; }
+        .ai-term .ai-you::before { content: "> "; color: var(--gold); }
+        .ai-term .ai-ok { color: var(--muted); padding-left: 1.4em; text-indent: -1.4em; }
+        .ai-term .ai-ok::before { content: "\2713  "; color: var(--gold-light); }
+        .ai-term .ai-cursor { display: inline-block; width: .6em; height: 1.1em; margin-top: 12px; background: var(--gold); vertical-align: middle; animation: ai-blink 1.6s ease-in-out infinite; }
+        @keyframes ai-blink { 0%, 100% { opacity: .15; } 50% { opacity: 1; } }
+        @media (prefers-reduced-motion: reduce) { .ai-term .ai-cursor { animation: none; } }
+        .ai-projects { margin-top: 90px; }
+        .ai-projects-head { max-width: 760px; margin: 0 auto 36px; text-align: center; }
+        .ai-projects-head h3 { font-size: clamp(1.5rem, 3vw, 2.1rem); line-height: 1.1; margin: 16px 0 12px; text-transform: uppercase; }
+        .ai-projects-head h3 em { font-style: normal; background: var(--gold-grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .ai-projects-head p { margin: 0; color: var(--muted); font-weight: 300; }
+        .ai-proj-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; }
+        @media (min-width: 700px) { .ai-proj-list { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 1040px) { .ai-proj-list { grid-template-columns: repeat(3, 1fr); } }
+        .ai-chips { list-style: none; margin: 24px 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+        .ai-chips li { padding: 9px 16px; border: 1px solid var(--line); border-radius: 999px; background: rgba(201, 164, 92, .05); color: var(--gold-light); font-size: .7rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+        .ai-proj h4 a { color: inherit; text-decoration: none; }
+        .ai-proj h4 a:hover { color: var(--gold-light); }
+        .ai-proj { padding: 26px 24px; border: 1px solid var(--line-soft); border-radius: var(--radius); background: var(--panel); text-align: left; transition: border-color .2s; }
+        .ai-proj:hover { border-color: var(--line); }
+        .ai-proj .eyebrow { font-size: .6rem; justify-content: flex-start; text-align: left; }
+        .ai-proj .eyebrow::before { width: 18px; }
+        .ai-proj h4 { font-size: 1.05rem; font-stretch: var(--wide); text-transform: uppercase; letter-spacing: .04em; margin: 14px 0 10px; color: var(--ivory); }
+        .ai-proj p { margin: 0; color: var(--muted); font-weight: 300; font-size: .9rem; }
         .blog-cards { list-style: none; margin: 0 0 36px; padding: 0; display: grid; gap: 18px; }
         @media (min-width: 900px) { .blog-cards { grid-template-columns: repeat(3, 1fr); } }
         .blog-card { display: flex; flex-direction: column; height: 100%; padding: 28px 26px; border: 1px solid var(--line-soft); border-radius: var(--radius); background: var(--panel); text-decoration: none; transition: border-color .2s; }
@@ -219,11 +260,12 @@
             </a>
             <nav class="nav-links" aria-label="Main">
                 <a href="#services" data-i18n="nav.services">服务</a>
+                <a href="#ai" data-i18n="nav.ai">AI</a>
                 <a href="#approach" data-i18n="nav.approach">工作方式</a>
                 <a href="#about" data-i18n="nav.about">关于</a>
                 <a href="mirrorball.html" class="shop-link" data-i18n="nav.mirror">商店</a>
                 <a href="../blog/index.html">Blog</a>
-                <a href="verkoopsvoorwaarden.html" data-i18n="nav.terms">销售条款</a>
+                <a href="verkoopsvoorwaarden.html" class="nav-terms" data-i18n="nav.terms">销售条款</a>
                 <a href="#contact" class="btn btn-gold" data-i18n="nav.quote">获取报价</a>
             </nav>
             <div class="nav-right">
@@ -248,6 +290,7 @@
         </div>
         <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile">
             <a href="#services" data-i18n="nav.services">服务</a>
+            <a href="#ai" data-i18n="nav.ai">AI</a>
             <a href="#approach" data-i18n="nav.approach">工作方式</a>
             <a href="#about" data-i18n="nav.about">关于</a>
             <a href="mirrorball.html" class="shop-link" data-i18n="nav.mirror">商店</a>
@@ -476,6 +519,93 @@
             </div>
         </section>
 
+        <section id="ai" class="section ghost-host">
+            <div class="ghost" aria-hidden="true" data-ghost data-i18n="nav.ai">AI</div>
+            <div class="container">
+                <div class="ai-grid depth">
+                    <div class="section-head" data-3d="rise">
+                        <span class="eyebrow" data-i18n="ai.eyebrow">AI 咨询 &middot; Claude &middot; Unreal Engine</span>
+                        <h2 data-i18n="ai.title">面向<em>现场演出</em>的 AI</h2>
+                        <p class="lead" data-i18n="ai.text">从 Unreal Engine 预演到灯光控台编程，我每天都在自己的演出工作中使用 AI。现在我帮助制作公司、场馆和技术团队做到同样的事。实用、上手，围绕您已在使用的工具展开。</p>
+                        <a href="#contact" class="btn btn-gold">
+                            <span data-i18n="ai.cta">聊聊 AI 如何帮助您的团队</span>
+                            <svg fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </a>
+                    </div>
+                    <div class="ai-term" data-3d="rise" data-delay=".15" aria-label="Example: a stage built in Unreal Engine from one sentence">
+                        <div class="ai-term-bar"><i></i><i></i><i></i><span data-i18n="ai.panel">Claude &rarr; Unreal Engine 5</span></div>
+                        <div class="ai-term-body">
+                            <p class="ai-you" data-i18n="ai.prompt">搭建一根 12 米桁架，挂 8 台摇头灯，配接到 universe 1，并给我一个缓慢的奇偶暖白灯光效果。</p>
+                            <p class="ai-ok" data-i18n="ai.r1">桁架已放置：12 米，高 6 米</p>
+                            <p class="ai-ok" data-i18n="ai.r2">8 台 SuperStage 摇头已配接：universe 1</p>
+                            <p class="ai-ok" data-i18n="ai.r3">效果已保存：奇偶，渐变 3 秒</p>
+                            <span class="ai-cursor" aria-hidden="true"></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid">
+                    <div class="card-wrap"><article class="card" data-3d="flip-l" data-delay="0" data-tilt><div class="card-inner">
+                        <span class="num">01</span>
+                        <div class="icon"><svg fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 48 48"><path d="M6 12h36M10 12v4M24 12v4M38 12v4"/><path d="M7 16h6l-3 6zM21 16h6l-3 6zM35 16h6l-3 6z"/><path d="M10 22 4 42h12zM24 22l-6 20h12zM38 22l-6 20h12z" opacity=".55"/></svg></div>
+                        <h3 data-i18n="ai1.title">Claude + Unreal 预演</h3>
+                        <p data-i18n="ai1.text">用简单的话描述舞台，Claude 就会在 Unreal Engine 5 中搭建出来：桁架、布景和 SuperStage 灯具几分钟内放置并配接完成，而不是几个小时。我负责在您的电脑上安装并培训您的团队。</p>
+                    </div></article></div>
+                    <div class="card-wrap"><article class="card" data-3d="flip-up" data-delay=".15" data-tilt><div class="card-inner">
+                        <span class="num">02</span>
+                        <div class="icon"><svg fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 48 48"><rect x="5" y="9" width="38" height="28" rx="2"/><path d="m13 19 5 4-5 4M22 28h10"/><path d="M16 43h16M24 37v6"/></svg></div>
+                        <h3 data-i18n="ai2.title">演出自动化</h3>
+                        <p data-i18n="ai2.text">AI 帮助编写 grandMA3 Lua 插件和宏，把灯具清单转换为 DMX 配接表，并在演出前检查 cue 表。控台上少打字，现场少出错。</p>
+                    </div></article></div>
+                    <div class="card-wrap"><article class="card" data-3d="flip-r" data-delay=".3" data-tilt><div class="card-inner">
+                        <span class="num">03</span>
+                        <div class="icon"><svg fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 48 48"><circle cx="24" cy="15" r="7"/><path d="M10 42c1-8 7-13 14-13s13 5 14 13"/><path d="M40 6v8M36 10h8M8 20v6M5 23h6"/></svg></div>
+                        <h3 data-i18n="ai3.title">工作坊与咨询</h3>
+                        <p data-i18n="ai3.text">为设计师、编程师和技术团队提供实操工作坊，并坦诚说明 AI 在哪里能节省时间，以及在哪里现场演出必须由人来掌控。</p>
+                    </div></article></div>
+                </div>
+                <div class="ai-projects">
+                    <div class="ai-projects-head">
+                        <span class="eyebrow" data-i18n="aip.eyebrow">用 Claude 打造</span>
+                        <h3 data-i18n="aip.title">我用 AI <em>打造的作品</em></h3>
+                        <p data-i18n="aip.text">我用 Claude 为活动行业及其他领域开发软件。以下是我已完成的部分作品。</p>
+                        <ul class="ai-chips"><li data-i18n="aip.c1">Android 应用</li><li data-i18n="aip.c2">Windows 应用</li><li data-i18n="aip.c3">网站</li><li data-i18n="aip.c4">音频插件</li><li data-i18n="aip.c5">演出控制与活动插件</li></ul>
+                    </div>
+                    <ul class="ai-proj-list">
+                    <li class="ai-proj">
+                        <span class="eyebrow" data-i18n="aip5.tag">Unreal Engine 插件 &middot; Fab 上架</span>
+                        <h4><a href="mirrorball.html">PVE Mirror Ball</a></h4>
+                        <p data-i18n="aip5.text">一款基于物理的 Unreal Engine 5 镜面球。每块镜片反射出自己的光束，可通过 DMX 从灯光控台实时控制。</p>
+                    </li>
+                    <li class="ai-proj">
+                        <span class="eyebrow" data-i18n="aip1.tag">MCP 服务器 &middot; ChamSys MagicQ</span>
+                        <h4>MagicQ MCP</h4>
+                        <p data-i18n="aip1.text">让 Claude 通过网络为 MagicQ 控台编程：选择灯具、设置颜色和位置、录制素材和 cue、运行推杆，并读取控台画面来检查结果。</p>
+                    </li>
+                    <li class="ai-proj">
+                        <span class="eyebrow" data-i18n="aip2.tag">演出控制 &middot; Windows</span>
+                        <h4>NightCue</h4>
+                        <p data-i18n="aip2.text">一个 cue 表、一个 GO 键，统一控制音频、视频、灯光、OSC、MIDI 和时间码。为使用 Unreal Engine、grandMA3、MagicQ 和 Pioneer DJ 设备的演出打造。开发中。</p>
+                    </li>
+                    <li class="ai-proj">
+                        <span class="eyebrow" data-i18n="aip3.tag">音频插件</span>
+                        <h4>Squelch</h4>
+                        <p data-i18n="aip3.text">我自己的声音插件，用于制作 squelchy 合成器音色，与 Claude 一起设计和开发。</p>
+                    </li>
+                    <li class="ai-proj">
+                        <span class="eyebrow" data-i18n="aip6.tag">MCP 服务器 &middot; Gemini</span>
+                        <h4>Gemini MCP</h4>
+                        <p data-i18n="aip6.text">为 Claude 增加新工具，直接在对话中用 Google Gemini 生成图片和视频。</p>
+                    </li>
+                    <li class="ai-proj">
+                        <span class="eyebrow" data-i18n="aip4.tag">本网站</span>
+                        <h4>VanEngelandt.NET</h4>
+                        <p data-i18n="aip4.text">本网站由 Claude 协助打造：六种语言、页面顶部的摇头灯和开场灯光秀。</p>
+                    </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
         <section id="plugin" class="section product-teaser">
             <div class="container pt-grid">
                 <a class="pt-img" href="mirrorball.html" aria-label="PVE Mirror Ball System">
@@ -692,6 +822,7 @@
             <p>&copy; <span id="year">2026</span> VanEngelandt.NET. <span data-i18n="footer.rights">保留所有权利。</span></p>
             <div class="footer-links">
                 <a href="#services" data-i18n="nav.services">服务</a>
+                <a href="#ai" data-i18n="nav.ai">AI</a>
                 <a href="#about" data-i18n="nav.about">关于</a>
                 <a href="verkoopsvoorwaarden.html" data-i18n="nav.terms">销售条款</a>
                 <a href="../blog/index.html">Blog</a>
@@ -722,7 +853,7 @@
             hero.addEventListener('pointerleave', () => { tilt.style.setProperty('--ry', '0deg'); tilt.style.setProperty('--rx', '0deg'); });
         }
     </script>
-    <script src="../js/i18n.js?v=7bed9af0"></script>
+    <script src="../js/i18n.js?v=28981262"></script>
     <script src="../js/scroll3d.js?v=8bb88e5c"></script>
     <script src="../js/work.js?v=09a75aa4" defer></script>
     <script src="../js/lightshow.js?v=961a2a75" defer></script>
