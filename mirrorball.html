@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PVE Mirror Ball System | DMX Mirror Ball Plugin for Unreal Engine | VanEngelandt.NET</title>
-    <meta name="description" content="A physically based, DMX-controlled mirror ball for Unreal Engine 5.6, 5.7 and 5.8. Every mirror tile reflects its own ray into the haze. Built by a lighting designer. Available on Fab.">
+    <meta name="description" content="A physically based, DMX-controlled mirror ball for Unreal Engine 5.6, 5.7, 5.8 and 5.9. Every mirror tile reflects its own ray into the haze. Built by a lighting designer. Available on Fab.">
     <meta name="theme-color" content="#050505">
     <link rel="icon" type="image/svg+xml" href="images/logo-mark.svg">
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
@@ -21,7 +21,7 @@
     <link rel="alternate" hreflang="x-default" href="https://vanengelandt.net/mirrorball.html">
     <meta property="og:url" content="https://vanengelandt.net/mirrorball.html">
     <meta property="og:title" content="PVE Mirror Ball System | DMX Mirror Ball Plugin for Unreal Engine | VanEngelandt.NET">
-    <meta property="og:description" content="A physically based, DMX-controlled mirror ball for Unreal Engine 5.6, 5.7 and 5.8. Every mirror tile reflects its own ray into the haze. Built by a lighting designer. Available on Fab.">
+    <meta property="og:description" content="A physically based, DMX-controlled mirror ball for Unreal Engine 5.6, 5.7, 5.8 and 5.9. Every mirror tile reflects its own ray into the haze. Built by a lighting designer. Available on Fab.">
     <meta property="og:locale" content="en_GB">
     <meta property="og:locale:alternate" content="nl_BE">
     <meta property="og:locale:alternate" content="fr_BE">
@@ -36,7 +36,7 @@
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "PVE Mirror Ball System", "applicationCategory": "Unreal Engine plugin", "operatingSystem": "Windows", "image": "https://vanengelandt.net/images/products/mirrorball/hero-1600.jpg", "description": "A physically based, DMX-controlled mirror ball plugin for Unreal Engine 5.6, 5.7 and 5.8.", "url": "https://vanengelandt.net/mirrorball.html", "offers": {"@type": "Offer", "url": "https://www.fab.com/listings/8a78c392-fe46-4fb5-a8b2-a892cb195e57"}, "author": {"@type": "Person", "name": "Peter Van Engelandt"}, "publisher": {"@type": "Organization", "name": "PVE LightSync"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "PVE Mirror Ball System", "applicationCategory": "Unreal Engine plugin", "operatingSystem": "Windows", "softwareVersion": "1.4.0", "image": "https://vanengelandt.net/images/products/mirrorball/hero-1600.jpg", "description": "A physically based, DMX-controlled mirror ball plugin for Unreal Engine 5.6, 5.7, 5.8 and 5.9.", "url": "https://vanengelandt.net/mirrorball.html", "offers": {"@type": "Offer", "url": "https://www.fab.com/listings/8a78c392-fe46-4fb5-a8b2-a892cb195e57"}, "author": {"@type": "Person", "name": "Peter Van Engelandt"}, "publisher": {"@type": "Organization", "name": "PVE LightSync"}}</script>
     <link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/site.css?v=2ee3adaf">
     <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js');</script>
@@ -165,7 +165,7 @@
                     <a href="#trailer" class="btn btn-line" data-i18n="mb.watch">Watch the trailer</a>
                 </div>
                 <ul class="badges">
-                    <li>Unreal Engine 5.6 &middot; 5.7 &middot; 5.8</li>
+                    <li>Unreal Engine 5.6 &middot; 5.7 &middot; 5.8 &middot; 5.9</li>
                     <li>Windows</li>
                     <li>DMX Art-Net / sACN</li>
                     <li>Sequencer &amp; Movie Render Queue</li>
@@ -183,7 +183,7 @@
                     <h2 data-i18n="mb.trailerTitle">See it <em>in motion</em></h2>
                 </div>
                 <div class="video">
-                    <iframe src="https://www.youtube-nocookie.com/embed/Bx4BOYJnUG0" title="PVE Mirror Ball System 1.3 trailer" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+                    <iframe src="https://www.youtube-nocookie.com/embed/UWfE3UpJ01M" title="PVE Mirror Ball System 1.4 trailer" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
                 </div>
             </div>
         </section>
@@ -196,8 +196,8 @@
                     <p class="lead" data-i18n="mb.featLead">Not a texture or a fake projection: the reflections are calculated per mirror tile and traced into your level.</p>
                 </div>
                 <div class="f-grid">
-                    <article class="f-card"><span class="num">01</span><h3 data-i18n="mb.f1t">Per-tile reflections</h3><p data-i18n="mb.f1">About 1800 mirror tiles and up to 3000 reflection rays. Each ray is line-traced, so tile-shaped dots land correctly on walls, floors, trusses and people.</p></article>
-                    <article class="f-card"><span class="num">02</span><h3 data-i18n="mb.f2t">Light shafts in haze</h3><p data-i18n="mb.f2">Hundreds of crisp beams turning through the room, with a single Haze Amount slider for the look.</p></article>
+                    <article class="f-card"><span class="num">01</span><h3 data-i18n="mb.f1t">Per-tile reflections</h3><p data-i18n="mb.f1">About 1800 mirror tiles, up to about 5000 on the giant ball, and up to 3000 reflection rays. Each ray is line-traced, so tile-shaped dots land correctly on walls, floors, trusses and people.</p></article>
+                    <article class="f-card"><span class="num">02</span><h3 data-i18n="mb.f2t">Light shafts in haze</h3><p data-i18n="mb.f2">Hundreds of crisp beams turning through the room. Set the haze with one slider, or let the rays follow the fog in your level, with drifting clouds that make them flicker like real haze.</p></article>
                     <article class="f-card"><span class="num">03</span><h3 data-i18n="mb.f3t">Realistic pin spots</h3><p data-i18n="mb.f3">Up to 4 pin spots, each a complete fixture with its own direction, distance, height, zoom, RGB colour, dimmer and strobe. Objects in the beam really block the light.</p></article>
                     <article class="f-card"><span class="num">04</span><h3 data-i18n="mb.f4t">Full DMX control</h3><p data-i18n="mb.f4">8 or 26 channels over Art-Net or sACN: dimmer, rotation, RGB, strobe, zoom and chain length, plus the extra pin spots in 26-channel mode. DMX Library fixture patch, MVR import and a GDTF file included. Tested with ChamSys MagicQ.</p></article>
                     <article class="f-card"><span class="num">05</span><h3 data-i18n="mb.f5t">Motorised chain hoist</h3><p data-i18n="mb.f5">A motor with real chain links raises and lowers the ball smoothly, by hand, in Sequencer or over DMX.</p></article>
@@ -205,6 +205,9 @@
                     <article class="f-card"><span class="num">07</span><h3 data-i18n="mb.f7t">SuperStage support</h3><p data-i18n="mb.f7">Point a SuperStage moving head or wash at the ball and it makes its own rays and dots, in its own colour. No extra setup, and SuperStage stays optional.</p></article>
                     <article class="f-card"><span class="num">08</span><h3 data-i18n="mb.f8t">Any light, any colour</h3><p data-i18n="mb.f8">Every spot light in your level that hits the ball makes rays and dots in its own colour. Several colours on one ball at the same time.</p></article>
                     <article class="f-card"><span class="num">09</span><h3 data-i18n="mb.f9t">Quality presets</h3><p data-i18n="mb.f9">Low, Medium, High and Cinematic: one setting takes you from light hardware to movie renders.</p></article>
+                    <article class="f-card"><span class="num">10</span><h3 data-i18n="mb.f10t">Every kind of ball</h3><p data-i18n="mb.f10">Full ball, half ball for low ceilings, or a cluster of 2 to 7 balls on one rotating frame. From 30 cm up to a giant 2 m stage ball, with tiles from 1 to 5 cm.</p></article>
+                    <article class="f-card"><span class="num">11</span><h3 data-i18n="mb.f11t">Looks and music mode</h3><p data-i18n="mb.f11">Type a look in plain words, such as “70s disco slow”, and the ball fades to it. In music mode it finds the beat and moves with the song. DMX from your desk always wins.</p></article>
+                    <article class="f-card"><span class="num">12</span><h3 data-i18n="mb.f12t">Faster setup</h3><p data-i18n="mb.f12">Aim nearby spot lights at the ball in one click, take the first free DMX address and build a Sequencer show from the BPM. In Unreal 5.9 an AI assistant can set up balls by text.</p></article>
                 </div>
             </div>
         </section>
@@ -217,6 +220,9 @@
                 </div>
                 <div class="gallery">
                     <button type="button" class="wide" data-full="images/products/mirrorball/outside-cine-1600.jpg"><img src="images/products/mirrorball/outside-cine-1600.jpg" loading="lazy" data-i18n-alt="mb.g1" alt="Mirror ball outdoors with blue rays, cinema format"></button>
+                    <button type="button" data-full="images/products/mirrorball/half-ball-1600.jpg"><img src="images/products/mirrorball/half-ball-800.jpg" loading="lazy" data-i18n-alt="mb.g13" alt="Half ball for low ceilings with warm white rays"></button>
+                    <button type="button" data-full="images/products/mirrorball/ball-cluster-1600.jpg"><img src="images/products/mirrorball/ball-cluster-800.jpg" loading="lazy" data-i18n-alt="mb.g12" alt="A cluster of mirror balls on one rotating frame"></button>
+                    <button type="button" data-full="images/products/mirrorball/giant-ball-1600.jpg"><img src="images/products/mirrorball/giant-ball-800.jpg" loading="lazy" data-i18n-alt="mb.g14" alt="Giant 2 m mirror ball with rays and wall dots"></button>
                     <button type="button" data-full="images/products/mirrorball/rays-white-1600.jpg"><img src="images/products/mirrorball/rays-white-800.jpg" loading="lazy" data-i18n-alt="mb.g2" alt="White light rays and wall dots"></button>
                     <button type="button" data-full="images/products/mirrorball/rays-blue-1600.jpg"><img src="images/products/mirrorball/rays-blue-800.jpg" loading="lazy" data-i18n-alt="mb.g3" alt="Blue rays over the ceiling"></button>
                     <button type="button" data-full="images/products/mirrorball/rays-magenta-1600.jpg"><img src="images/products/mirrorball/rays-magenta-800.jpg" loading="lazy" data-i18n-alt="mb.g4" alt="Magenta rays in haze"></button>
@@ -245,7 +251,7 @@
                     <h2 data-i18n="mb.specTitle">At a glance</h2>
                 </div>
                 <div class="specs">
-                    <div class="spec"><small data-i18n="mb.s1">Engine</small><span>Unreal Engine 5.6, 5.7, 5.8</span></div>
+                    <div class="spec"><small data-i18n="mb.s1">Engine</small><span>Unreal Engine 5.6, 5.7, 5.8, 5.9</span></div>
                     <div class="spec"><small data-i18n="mb.s2">Platform</small><span>Windows (Win64)</span></div>
                     <div class="spec"><small data-i18n="mb.s3">Type</small><span data-i18n="mb.s3v">C++ code plugin, 1 runtime module</span></div>
                     <div class="spec"><small data-i18n="mb.s4">DMX</small><span data-i18n="mb.s4v">8 or 26 channels, Art-Net / sACN</span></div>
@@ -306,6 +312,6 @@
         lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
         document.addEventListener('keydown', e => { if (!lb.open) return; if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); });
     </script>
-    <script src="js/i18n.js?v=055e6471"></script>
+    <script src="js/i18n.js?v=72eeb457"></script>
 </body>
 </html>
