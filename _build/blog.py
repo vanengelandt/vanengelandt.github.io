@@ -10,7 +10,6 @@ It writes blog/<slug>.html for every post, the blog/index.html overview and
 adds the blog pages to sitemap.xml. Commit the generated files too.
 """
 import glob, hashlib, html, os, re
-from datetime import date
 
 import markdown
 
@@ -23,6 +22,8 @@ BUSINESS = [
     ('Email', '<a href="mailto:info@vanengelandt.net">info@vanengelandt.net</a>'),
     ('Web', '<a href="https://vanengelandt.net/">vanengelandt.net</a>'),
 ]
+# Fixed in the file so a rebuild next year gives the same pages; the page itself shows the current year
+YEAR = 2026
 MONTHS = 'January February March April May June July August September October November December'.split()
 
 
@@ -165,15 +166,17 @@ def page(title, desc, canonical, body, og_type='article', image=None):
 
     <footer class="site-footer">
         <div class="container footer-inner">
-            <p>&copy; {date.today().year} VanEngelandt.NET · Peter Van Engelandt · Plaatsweg 17, 8560 Gullegem (Wevelgem), Belgium · VAT BE0671.817.248 · <a href="mailto:info@vanengelandt.net">info@vanengelandt.net</a></p>
+            <p>&copy; <span id="year">{YEAR}</span> VanEngelandt.NET · Peter Van Engelandt · Plaatsweg 17, 8560 Gullegem (Wevelgem), Belgium · VAT BE0671.817.248 · <a href="mailto:info@vanengelandt.net">info@vanengelandt.net</a></p>
             <div class="footer-links">
                 <a href="../index.html#services">Services</a>
                 <a href="../mirrorball.html">Shop</a>
                 <a href="index.html">Blog</a>
                 <a href="../index.html#contact">Contact</a>
+                <a href="../privacy.html">Privacy</a>
             </div>
         </div>
     </footer>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
 '''

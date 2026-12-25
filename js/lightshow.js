@@ -467,7 +467,15 @@
     // Colour buttons on the truss
     const swatches = [...document.querySelectorAll('.rig-colors [data-colour]')];
     const markPick = () => swatches.forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.colour === pick)));
+    // On small screens the buttons are folded to one: the first tap opens them, a choice or a tap elsewhere folds them
+    const rack = document.querySelector('.rig-colors');
+    const folds = window.matchMedia('(max-width: 1099px)');
+    const fold = () => rack && rack.classList.remove('open');
+    document.addEventListener('click', e => { if (rack && !rack.contains(e.target)) fold(); });
+    window.addEventListener('scroll', fold, { passive: true });
     swatches.forEach(b => b.addEventListener('click', () => {
+        if (folds.matches && !rack.classList.contains('open')) { rack.classList.add('open'); return; }
+        fold();
         pick = +b.dataset.colour;
         try { localStorage.setItem('lightColour', String(pick)); } catch (e) {}
         markPick();

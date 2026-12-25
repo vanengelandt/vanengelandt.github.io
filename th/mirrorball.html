@@ -54,6 +54,7 @@
 
         /* Big Fab button */
         .btn-fab { padding: 20px 38px; font-size: .86rem; }
+        @media (max-width: 420px) { .btn-fab { padding: 18px 20px; font-size: .74rem; letter-spacing: .1em; } }
         .btn-fab .fab-mark { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 6px; background: #120d04; color: var(--gold-light); font: 900 .78rem/1 var(--sans); font-stretch: var(--wide); letter-spacing: 0; }
 
         /* ---------- Video ---------- */
@@ -181,7 +182,7 @@
                     <h2 data-i18n="mb.trailerTitle">ชมแบบ<em>เคลื่อนไหว</em></h2>
                 </div>
                 <div class="video">
-                    <iframe src="https://www.youtube-nocookie.com/embed/od15P0r3vtI" title="PVE Mirror Ball System trailer" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+                    <iframe src="https://www.youtube-nocookie.com/embed/Bx4BOYJnUG0" title="PVE Mirror Ball System 1.3 trailer" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
                 </div>
             </div>
         </section>
@@ -196,10 +197,13 @@
                 <div class="f-grid">
                     <article class="f-card"><span class="num">01</span><h3 data-i18n="mb.f1t">แสงสะท้อนแยกทีละชิ้น</h3><p data-i18n="mb.f1">กระจกราว 1800 ชิ้น และลำแสงสะท้อนสูงสุด 3000 ลำ ทุกลำผ่านการติดตามเส้นแสง จุดแสงรูปกระจกจึงตกบนผนัง พื้น ทรัส และผู้คนได้อย่างถูกต้อง</p></article>
                     <article class="f-card"><span class="num">02</span><h3 data-i18n="mb.f2t">ลำแสงในหมอกควัน</h3><p data-i18n="mb.f2">ลำแสงคมชัดนับร้อยหมุนไปทั่วห้อง ปรับลุคได้ด้วยแถบเลื่อน Haze Amount เพียงอันเดียว</p></article>
-                    <article class="f-card"><span class="num">03</span><h3 data-i18n="mb.f3t">พินสปอตที่สมจริง</h3><p data-i18n="mb.f3">ไฟพินสปอตในขาแขวน ปรับระยะ ความสูง ซูม สี RGB สโตรบ แสงเรืองที่เลนส์ และจุดแสงได้ วัตถุที่อยู่ในลำแสงจะบังแสงได้จริง</p></article>
-                    <article class="f-card"><span class="num">04</span><h3 data-i18n="mb.f4t">ควบคุมด้วย DMX ได้เต็มรูปแบบ</h3><p data-i18n="mb.f4">8 ช่องผ่าน Art-Net หรือ sACN: ดิมเมอร์ การหมุน แดง เขียว น้ำเงิน สโตรบ ซูม และความยาวโซ่ มีไฟล์ GDTF ให้ ทดสอบกับ ChamSys MagicQ แล้ว</p></article>
+                    <article class="f-card"><span class="num">03</span><h3 data-i18n="mb.f3t">พินสปอตที่สมจริง</h3><p data-i18n="mb.f3">พินสปอตสูงสุด 4 ดวง แต่ละดวงเป็นโคมไฟสมบูรณ์ที่มีทิศทาง ระยะ ความสูง ซูม สี RGB ดิมเมอร์ และสโตรบของตัวเอง วัตถุที่อยู่ในลำแสงจะบังแสงได้จริง</p></article>
+                    <article class="f-card"><span class="num">04</span><h3 data-i18n="mb.f4t">ควบคุมด้วย DMX ได้เต็มรูปแบบ</h3><p data-i18n="mb.f4">8 หรือ 26 ช่องผ่าน Art-Net หรือ sACN: ดิมเมอร์ การหมุน RGB สโตรบ ซูม และความยาวโซ่ พร้อมพินสปอตเพิ่มเติมในโหมด 26 ช่อง รองรับการแพตช์ผ่าน DMX Library การนำเข้า MVR และมีไฟล์ GDTF ให้ ทดสอบกับ ChamSys MagicQ แล้ว</p></article>
                     <article class="f-card"><span class="num">05</span><h3 data-i18n="mb.f5t">รอกโซ่ไฟฟ้า</h3><p data-i18n="mb.f5">มอเตอร์พร้อมข้อโซ่จริงยกและลดลูกบอลได้อย่างนุ่มนวล ทั้งด้วยมือ ใน Sequencer หรือผ่าน DMX</p></article>
                     <article class="f-card"><span class="num">06</span><h3 data-i18n="mb.f6t">พร้อมสำหรับงานโปรดักชัน</h3><p data-i18n="mb.f6">ทุกพารามิเตอร์ของโชว์ตั้งคีย์ได้ใน Sequencer เพื่อเรนเดอร์ที่สะอาดด้วย Movie Render Queue ใช้งานได้ในบิลด์ Windows ที่แพ็กแล้ว และปรับให้ทำงานบนทุกคอร์ของ CPU</p></article>
+                    <article class="f-card"><span class="num">07</span><h3 data-i18n="mb.f7t">รองรับ SuperStage</h3><p data-i18n="mb.f7">หันมูฟวิงเฮดหรือไฟวอชของ SuperStage ไปที่ลูกบอล แล้วจะเกิดลำแสงและจุดแสงในสีของไฟดวงนั้นเอง ไม่ต้องตั้งค่าเพิ่ม และ SuperStage เป็นเพียงตัวเลือก</p></article>
+                    <article class="f-card"><span class="num">08</span><h3 data-i18n="mb.f8t">ไฟทุกดวง ทุกสี</h3><p data-i18n="mb.f8">สปอตไลต์ทุกดวงในฉากที่ส่องโดนลูกบอลจะสร้างลำแสงและจุดแสงในสีของตัวเอง มีหลายสีบนลูกบอลเดียวได้พร้อมกัน</p></article>
+                    <article class="f-card"><span class="num">09</span><h3 data-i18n="mb.f9t">พรีเซ็ตคุณภาพ</h3><p data-i18n="mb.f9">Low, Medium, High และ Cinematic: ตั้งค่าเดียว ใช้ได้ตั้งแต่เครื่องสเปกเบาไปจนถึงงานเรนเดอร์ภาพยนตร์</p></article>
                 </div>
             </div>
         </section>
@@ -243,8 +247,8 @@
                     <div class="spec"><small data-i18n="mb.s1">เอนจิน</small><span>Unreal Engine 5.6, 5.7, 5.8</span></div>
                     <div class="spec"><small data-i18n="mb.s2">แพลตฟอร์ม</small><span>Windows (Win64)</span></div>
                     <div class="spec"><small data-i18n="mb.s3">ประเภท</small><span data-i18n="mb.s3v">ปลั๊กอินโค้ด C++ 1 รันไทม์โมดูล</span></div>
-                    <div class="spec"><small data-i18n="mb.s4">DMX</small><span data-i18n="mb.s4v">8 ช่อง Art-Net / sACN</span></div>
-                    <div class="spec"><small data-i18n="mb.s5">เนื้อหา</small><span data-i18n="mb.s5v">4 แมทีเรียล 2 เมช แผนที่ตัวอย่าง</span></div>
+                    <div class="spec"><small data-i18n="mb.s4">DMX</small><span data-i18n="mb.s4v">8 หรือ 26 ช่อง Art-Net / sACN</span></div>
+                    <div class="spec"><small data-i18n="mb.s5">เนื้อหา</small><span data-i18n="mb.s5v">5 แมทีเรียล 2 เมช แผนที่ตัวอย่าง</span></div>
                     <div class="spec"><small data-i18n="mb.s6">ส่วนเสริม</small><span data-i18n="mb.s6v">ไฟล์ GDTF ระบบกำกับกล้อง โหมดบิน</span></div>
                     <div class="spec"><small data-i18n="mb.s7">เวิร์กโฟลว์</small><span>Sequencer &amp; Movie Render Queue</span></div>
                     <div class="spec"><small data-i18n="mb.s8">เอกสาร</small><span><a href="https://drive.google.com/file/d/1hgyGduXK-wFpfZDuhUGO9B26YFg5Yp1X/view" target="_blank" rel="noopener" style="color: var(--gold-light)" data-i18n="mb.s8v">คู่มือผู้ใช้ (PDF)</a></span></div>
@@ -276,6 +280,7 @@
                 <a href="index.html" data-i18n="mb.home">หน้าแรก</a>
                 <a href="index.html#services" data-i18n="nav.services">บริการ</a>
                 <a href="verkoopsvoorwaarden.html" data-i18n="nav.terms">เงื่อนไขการขาย</a>
+                <a href="privacy.html" data-i18n="nav.privacy">ความเป็นส่วนตัว</a>
                 <a href="#" data-i18n="footer.top">กลับขึ้นด้านบน</a>
             </div>
         </div>
@@ -300,6 +305,6 @@
         lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
         document.addEventListener('keydown', e => { if (!lb.open) return; if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); });
     </script>
-    <script src="../js/i18n.js?v=aaf9c6ff"></script>
+    <script src="../js/i18n.js?v=055e6471"></script>
 </body>
 </html>

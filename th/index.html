@@ -36,7 +36,7 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="VanEngelandt Event Services logo under moving-head beams">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://vanengelandt.net/#business", "name": "VanEngelandt.NET", "alternateName": "VanEngelandt Event Services", "url": "https://vanengelandt.net/", "logo": "https://vanengelandt.net/images/apple-touch-icon.png", "image": "https://vanengelandt.net/images/og-image.jpg", "description": "Independent lighting designer and show technician in Wevelgem, Belgium: lighting, laser and video design, previsualisation and live show operation for events.", "email": "info@vanengelandt.net", "vatID": "BE0671817248", "address": {"@type": "PostalAddress", "streetAddress": "Plaatsweg 17", "postalCode": "8560", "addressLocality": "Wevelgem", "addressRegion": "West-Vlaanderen", "addressCountry": "BE"}, "areaServed": [{"@type": "Country", "name": "Belgium"}, {"@type": "Country", "name": "Netherlands"}, {"@type": "Country", "name": "France"}], "founder": {"@type": "Person", "name": "Peter Van Engelandt", "jobTitle": "Lighting designer"}, "knowsLanguage": ["nl", "en", "fr"], "sameAs": ["https://www.facebook.com/vanengelandt"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Lighting design and previsualisation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Show programming and operation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Laser design"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Video and media servers"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Technical production support"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Equipment consultancy and rental"}}]}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://vanengelandt.net/#business", "name": "VanEngelandt.NET", "alternateName": "VanEngelandt Event Services", "url": "https://vanengelandt.net/", "logo": "https://vanengelandt.net/images/apple-touch-icon.png", "image": "https://vanengelandt.net/images/og-image.jpg", "description": "Independent lighting designer and show technician in Wevelgem, Belgium: lighting, laser and video design, previsualisation and live show operation for events.", "email": "info@vanengelandt.net", "vatID": "BE0671817248", "address": {"@type": "PostalAddress", "streetAddress": "Plaatsweg 17", "postalCode": "8560", "addressLocality": "Gullegem", "addressRegion": "West-Vlaanderen", "addressCountry": "BE"}, "areaServed": [{"@type": "Country", "name": "Belgium"}, {"@type": "Country", "name": "Netherlands"}, {"@type": "Country", "name": "France"}], "founder": {"@type": "Person", "name": "Peter Van Engelandt", "jobTitle": "Lighting designer"}, "knowsLanguage": ["nl", "en", "fr"], "sameAs": ["https://www.facebook.com/vanengelandt"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Lighting design and previsualisation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Show programming and operation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Laser design"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Video and media servers"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Technical production support"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Equipment consultancy and rental"}}]}}</script>
     <link rel="preload" href="../fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="../css/site.css?v=f8088d54">
     <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js');</script>
@@ -68,6 +68,13 @@
         .rig-colors button:hover { transform: scale(1.15); }
         .rig-colors button[aria-pressed="true"] { outline: 2px solid var(--gold); outline-offset: 2px; box-shadow: 0 0 16px 2px var(--c); }
         .rig-colors button:focus-visible { outline: 2px solid var(--ivory); outline-offset: 2px; }
+        /* Phones and tablets: only the chosen colour shows, a tap opens the others, so they never cover the text */
+        @media (max-width: 1099px) {
+            .rig-colors { right: 8px; padding: 5px; gap: 9px; }
+            .rig-colors button { width: 26px; height: 26px; }
+            .rig-colors:not(.open) { background: none; border-color: transparent; }
+            .rig-colors:not(.open) button:not([aria-pressed="true"]) { display: none; }
+        }
         .hero .depth { width: 100%; }
         .hero-inner { text-align: center; max-width: 920px; margin: 0 auto; transform-style: preserve-3d; }
         .hero-inner > * { transform-origin: 50% 0%; }
@@ -111,6 +118,7 @@
         .ai-grid .btn { max-width: 100%; white-space: normal; }
         @media (max-width: 420px) { .ai-grid .btn { letter-spacing: .14em; padding-left: 22px; padding-right: 22px; } }
         @media (max-width: 1379px) { .nav-links .nav-terms { display: none; } }
+        :lang(nl) .nav-links .nav-terms, :lang(fr) .nav-links .nav-terms { display: none; }   /* longer words leave no room: the link is in the phone menu and the footer */
         .ai-grid .section-head { margin-bottom: 0; }
         @media (min-width: 960px) { .ai-grid .section-head { text-align: left; } .ai-grid .section-head .eyebrow { justify-content: flex-start; } .ai-grid .section-head::after { margin-left: 0; } }
         .ai-grid .lead { margin-bottom: 32px; }
@@ -215,7 +223,7 @@
         @media (min-width: 960px) { .about-grid { grid-template-columns: 1fr 1.1fr; gap: 90px; } }
         .about-visual { position: relative; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: #070605; box-shadow: 0 50px 100px -40px rgba(201, 164, 92, .35); }
         .about-visual::after { content: ""; position: absolute; inset: 14px; border: 1px solid rgba(201, 164, 92, .22); pointer-events: none; }
-        .about-visual svg { width: 100%; height: auto; }
+        .about-visual img { display: block; width: 100%; height: auto; }
         .about h2 { margin: 22px 0 28px; }
         .about p { color: var(--muted); font-weight: 300; margin: 0 0 18px; }
         .about strong { color: var(--ivory); font-weight: 500; }
@@ -304,12 +312,12 @@
 
     <canvas id="rig-canvas" class="rig-canvas" aria-hidden="true"></canvas>
     <canvas id="truss-canvas" class="truss-canvas" aria-hidden="true"></canvas>
-    <div class="rig-colors" role="group" aria-label="Light colour">
-        <button type="button" data-colour="0" style="--c: #f4e4c2" aria-label="Warm white"></button>
-        <button type="button" data-colour="1" style="--c: #e5484d" aria-label="Red"></button>
-        <button type="button" data-colour="2" style="--c: #30a46c" aria-label="Green"></button>
-        <button type="button" data-colour="3" style="--c: #3e63dd" aria-label="Blue"></button>
-        <button type="button" data-colour="4" style="--c: #b0509e" aria-label="Magenta"></button>
+    <div class="rig-colors" role="group" data-i18n-aria="rig.label" aria-label="สีของแสง">
+        <button type="button" data-colour="0" style="--c: #f4e4c2" data-i18n-aria="rig.c0" aria-label="ขาวอุ่น"></button>
+        <button type="button" data-colour="1" style="--c: #e5484d" data-i18n-aria="rig.c1" aria-label="แดง"></button>
+        <button type="button" data-colour="2" style="--c: #30a46c" data-i18n-aria="rig.c2" aria-label="เขียว"></button>
+        <button type="button" data-colour="3" style="--c: #3e63dd" data-i18n-aria="rig.c3" aria-label="น้ำเงิน"></button>
+        <button type="button" data-colour="4" style="--c: #b0509e" data-i18n-aria="rig.c4" aria-label="ม่วงแดง"></button>
     </div>
     <main>
         <section id="home" class="hero">
@@ -713,43 +721,8 @@
         <section id="about" class="section about">
             <div class="container about-grid">
                 <div class="depth">
-                    <div class="about-visual" data-3d="flip-l" aria-hidden="true">
-                        <!-- Illustrated stage in gold. Replace with a photo any time, e.g. <img src="../images/about.jpg"> -->
-                        <svg viewBox="0 0 600 460">
-                            <defs>
-                                <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ecd9a6" stop-opacity=".75"/><stop offset="1" stop-color="#c9a45c" stop-opacity="0"/></linearGradient>
-                                <linearGradient id="beam2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6de" stop-opacity=".55"/><stop offset="1" stop-color="#fff6de" stop-opacity="0"/></linearGradient>
-                                <radialGradient id="floor" cx="50%" cy="100%" r="60%"><stop offset="0" stop-color="#c9a45c" stop-opacity=".35"/><stop offset="1" stop-color="#c9a45c" stop-opacity="0"/></radialGradient>
-                                <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
-                            </defs>
-                            <rect width="600" height="460" fill="#070605"/>
-                            <g filter="url(#soft)">
-                                <polygon points="95,82 105,82 240,400 10,400" fill="url(#beam)"/>
-                                <polygon points="225,82 235,82 330,400 170,400" fill="url(#beam2)"/>
-                                <polygon points="365,82 375,82 430,400 270,400" fill="url(#beam2)"/>
-                                <polygon points="495,82 505,82 590,400 360,400" fill="url(#beam)"/>
-                            </g>
-                            <g stroke="#e8cf8f" stroke-width="1" opacity=".55">
-                                <line x1="300" y1="92" x2="30" y2="260"/><line x1="300" y1="92" x2="110" y2="300"/>
-                                <line x1="300" y1="92" x2="210" y2="320"/><line x1="300" y1="92" x2="390" y2="320"/>
-                                <line x1="300" y1="92" x2="490" y2="300"/><line x1="300" y1="92" x2="570" y2="260"/>
-                            </g>
-                            <g stroke="#8a6a2c" stroke-width="1.6" fill="none">
-                                <rect x="30" y="46" width="540" height="22"/>
-                                <path d="M30 68 52 46 74 68 96 46 118 68 140 46 162 68 184 46 206 68 228 46 250 68 272 46 294 68 316 46 338 68 360 46 382 68 404 46 426 68 448 46 470 68 492 46 514 68 536 46 558 68"/>
-                            </g>
-                            <g fill="#15120c" stroke="#c9a45c" stroke-width="1.2">
-                                <rect x="88" y="68" width="24" height="16" rx="3"/><rect x="218" y="68" width="24" height="16" rx="3"/>
-                                <rect x="358" y="68" width="24" height="16" rx="3"/><rect x="488" y="68" width="24" height="16" rx="3"/>
-                                <circle cx="300" cy="84" r="10"/>
-                            </g>
-                            <g fill="#f3e3b3"><circle cx="100" cy="82" r="3.5"/><circle cx="230" cy="82" r="3.5"/><circle cx="370" cy="82" r="3.5"/><circle cx="500" cy="82" r="3.5"/><circle cx="300" cy="88" r="3.5"/></g>
-                            <rect x="0" y="350" width="600" height="110" fill="url(#floor)"/>
-                            <rect x="40" y="382" width="520" height="8" rx="2" fill="#1c1810"/>
-                            <g fill="#000">
-                                <path d="M0 460V432c10-14 26-14 34 0 6-18 30-20 38-2 8-16 30-16 36 2 8-14 28-14 36 0 6-20 32-20 40-2 8-12 26-14 34 2 10-16 32-16 40 0 8-14 26-14 34 0 8-18 32-18 40 0 8-12 28-12 34 2 8-18 30-18 38 0 8-14 30-14 36 0 8-16 30-16 38 0 6-14 24-14 32 0 8-16 28-16 30-6V460z"/>
-                            </g>
-                        </svg>
+                    <div class="about-visual" data-3d="flip-l">
+                        <img src="../images/about/peter-at-the-desk-1200.jpg" srcset="../images/about/peter-at-the-desk-700.jpg 700w, ../images/about/peter-at-the-desk-1200.jpg 1200w" sizes="(min-width: 960px) 45vw, 92vw" width="1200" height="1500" loading="lazy" data-i18n-alt="about.alt" alt="Peter Van Engelandt ที่คอนโซลไฟ โดยมีเวทีอยู่ด้านหลัง">
                     </div>
                 </div>
                 <div class="depth">
@@ -802,7 +775,7 @@
                         </div>
                         <div class="row">
                             <div class="ci"><svg fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
-                            <div><small data-i18n="label.website">เว็บไซต์</small><a href="http://www.vanengelandt.net" target="_blank" rel="noopener noreferrer">www.vanengelandt.net</a></div>
+                            <div><small data-i18n="label.website">เว็บไซต์</small><a href="https://vanengelandt.net/" target="_blank" rel="noopener noreferrer">www.vanengelandt.net</a></div>
                         </div>
                         <div class="row">
                             <div class="ci"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8.5c0-.3.2-.5.5-.5z"/></svg></div>
@@ -810,7 +783,7 @@
                         </div>
                         <div class="row">
                             <div class="ci"><svg fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></div>
-                            <div><small data-i18n="label.address">ที่อยู่</small><span>Plaatsweg 17, 8560 Wevelgem, Belgium</span></div>
+                            <div><small data-i18n="label.address">ที่อยู่</small><span>Plaatsweg 17, 8560 Gullegem (Wevelgem), </span><span data-i18n="contact.country">เบลเยียม</span></div>
                         </div>
                     </div></div>
                     <div class="depth"><div class="contact-card" data-3d="flip-r">
@@ -845,6 +818,7 @@
                 <a href="#ai" data-i18n="nav.ai">AI</a>
                 <a href="#about" data-i18n="nav.about">เกี่ยวกับเรา</a>
                 <a href="verkoopsvoorwaarden.html" data-i18n="nav.terms">เงื่อนไขการขาย</a>
+                <a href="privacy.html" data-i18n="nav.privacy">ความเป็นส่วนตัว</a>
                 <a href="../blog/index.html">Blog</a>
                 <a href="#home" data-i18n="footer.top">กลับขึ้นด้านบน</a>
             </div>
@@ -873,9 +847,9 @@
             hero.addEventListener('pointerleave', () => { tilt.style.setProperty('--ry', '0deg'); tilt.style.setProperty('--rx', '0deg'); });
         }
     </script>
-    <script src="../js/i18n.js?v=aaf9c6ff"></script>
+    <script src="../js/i18n.js?v=055e6471"></script>
     <script src="../js/scroll3d.js?v=8bb88e5c"></script>
     <script src="../js/work.js?v=09a75aa4" defer></script>
-    <script src="../js/lightshow.js?v=961a2a75" defer></script>
+    <script src="../js/lightshow.js?v=62e3d11e" defer></script>
 </body>
 </html>

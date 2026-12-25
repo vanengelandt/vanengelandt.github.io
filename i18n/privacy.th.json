@@ -1,0 +1,58 @@
+{
+ "meta.privacy": "คำชี้แจงความเป็นส่วนตัว | VanEngelandt.NET",
+ "meta.privacyDesc": "เว็บไซต์นี้เก็บข้อมูลอะไรเกี่ยวกับคุณ และไม่เก็บอะไร",
+ "pv.title": "คำชี้แจง<em>ความเป็นส่วนตัว</em>",
+ "pv.lead": "เว็บไซต์นี้เก็บข้อมูลอะไรเกี่ยวกับคุณ และไม่เก็บอะไร",
+ "pv.updated": "อัปเดตล่าสุด: 25 ธันวาคม 2026",
+ "sections": [
+  {
+   "num": "1",
+   "title": "ผู้รับผิดชอบ",
+   "paras": [
+    "VanEngelandt.NET, Peter Van Engelandt, Plaatsweg 17, 8560 Gullegem (Wevelgem) ประเทศเบลเยียม เลขทะเบียนภาษีมูลค่าเพิ่ม BE0671.817.248 คำถามเกี่ยวกับข้อมูลของคุณ: <a href=\"mailto:info@vanengelandt.net\">info@vanengelandt.net</a>"
+   ]
+  },
+  {
+   "num": "2",
+   "title": "สถิติผู้เข้าชม",
+   "paras": [
+    "ผมนับจำนวนผู้เข้าชมด้วย <a href=\"https://www.goatcounter.com/help/privacy\" target=\"_blank\" rel=\"noopener\">GoatCounter</a> ซึ่งไม่ใช้คุกกี้และไม่เก็บที่อยู่ IP ของคุณ ผมเห็นเฉพาะยอดรวม เช่น หน้าที่เข้าชม ประเทศ เบราว์เซอร์ และขนาดหน้าจอ"
+   ]
+  },
+  {
+   "num": "3",
+   "title": "วิดีโอ",
+   "paras": [
+    "วิดีโอมาจาก YouTube ในโหมดเพิ่มความเป็นส่วนตัว เมื่อวิดีโอโหลด เบราว์เซอร์ของคุณจะเชื่อมต่อกับ <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google</a> ซึ่งจะได้รับที่อยู่ IP ของคุณ และอาจเก็บข้อมูลเมื่อคุณเล่นวิดีโอ"
+   ]
+  },
+  {
+   "num": "4",
+   "title": "การตั้งค่าของคุณ",
+   "paras": [
+    "ภาษาและสีของแสงที่คุณเลือกเก็บไว้ในเบราว์เซอร์ของคุณเอง ไม่ได้ส่งมาให้ผม คุณลบได้โดยล้างข้อมูลเว็บไซต์ในเบราว์เซอร์"
+   ]
+  },
+  {
+   "num": "5",
+   "title": "เมื่อคุณติดต่อผม",
+   "paras": [
+    "หากคุณส่งอีเมลถึงผม ผมจะใช้ข้อมูลของคุณเพื่อตอบกลับ เสนอราคา หรือทำงานให้คุณเท่านั้น ผมไม่ขายข้อมูลของคุณ ผมเก็บไว้เท่าที่จำเป็น และเก็บใบแจ้งหนี้ตามระยะเวลาที่กฎหมายเบลเยียมกำหนด"
+   ]
+  },
+  {
+   "num": "6",
+   "title": "โฮสติ้ง",
+   "paras": [
+    "เว็บไซต์นี้ทำงานบน <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\" target=\"_blank\" rel=\"noopener\">GitHub Pages</a> ซึ่ง GitHub อาจบันทึกที่อยู่ IP ของคุณเพื่อความปลอดภัย"
+   ]
+  },
+  {
+   "num": "7",
+   "title": "สิทธิของคุณ",
+   "paras": [
+    "คุณขอดู แก้ไข หรือลบข้อมูลของคุณ หรือคัดค้านการใช้ข้อมูลได้ โดยส่งอีเมลไปที่ <a href=\"mailto:info@vanengelandt.net\">info@vanengelandt.net</a> คุณยังร้องเรียนต่อหน่วยงานคุ้มครองข้อมูลของเบลเยียมได้ที่ <a href=\"https://www.dataprotectionauthority.be\" target=\"_blank\" rel=\"noopener\">dataprotectionauthority.be</a>"
+   ]
+  }
+ ]
+}

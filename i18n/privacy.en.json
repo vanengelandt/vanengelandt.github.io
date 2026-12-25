@@ -1,0 +1,58 @@
+{
+ "meta.privacy": "Privacy statement | VanEngelandt.NET",
+ "meta.privacyDesc": "What this website stores about you, and what it does not.",
+ "pv.title": "Privacy <em>statement</em>",
+ "pv.lead": "What this website stores about you, and what it does not.",
+ "pv.updated": "Last updated: 25 December 2026",
+ "sections": [
+  {
+   "num": "1",
+   "title": "Who is responsible",
+   "paras": [
+    "VanEngelandt.NET, Peter Van Engelandt, Plaatsweg 17, 8560 Gullegem (Wevelgem), Belgium. VAT BE0671.817.248. Questions about your data: <a href=\"mailto:info@vanengelandt.net\">info@vanengelandt.net</a>."
+   ]
+  },
+  {
+   "num": "2",
+   "title": "Visitor statistics",
+   "paras": [
+    "I count visits with <a href=\"https://www.goatcounter.com/help/privacy\" target=\"_blank\" rel=\"noopener\">GoatCounter</a>. It uses no cookies and does not store your IP address. I only see totals, such as pages viewed, country, browser and screen size."
+   ]
+  },
+  {
+   "num": "3",
+   "title": "Videos",
+   "paras": [
+    "The videos come from YouTube, in its privacy-enhanced mode. When a video loads, your browser connects to <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google</a>, which then receives your IP address and may store data when you play the video."
+   ]
+  },
+  {
+   "num": "4",
+   "title": "Your settings",
+   "paras": [
+    "Your language and light colour are saved in your own browser. They are not sent to me. You can delete them by clearing the site data in your browser."
+   ]
+  },
+  {
+   "num": "5",
+   "title": "When you contact me",
+   "paras": [
+    "If you send me an email, I use your details only to answer you, make a quote or carry out the job. I never sell them. I keep them as long as needed for that, and invoices as long as Belgian law requires."
+   ]
+  },
+  {
+   "num": "6",
+   "title": "Hosting",
+   "paras": [
+    "This site runs on <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\" target=\"_blank\" rel=\"noopener\">GitHub Pages</a>. GitHub may log your IP address for security."
+   ]
+  },
+  {
+   "num": "7",
+   "title": "Your rights",
+   "paras": [
+    "You can ask to see, correct or delete your data, or object to its use. Email <a href=\"mailto:info@vanengelandt.net\">info@vanengelandt.net</a>. You can also file a complaint with the Belgian Data Protection Authority: <a href=\"https://www.dataprotectionauthority.be\" target=\"_blank\" rel=\"noopener\">dataprotectionauthority.be</a>."
+   ]
+  }
+ ]
+}

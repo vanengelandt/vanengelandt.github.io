@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PVE Mirror Ball System | DMX-spiegelbolplugin voor Unreal Engine | VanEngelandt.NET</title>
-    <meta name="description" content="Een fysiek correcte, via DMX bestuurde spiegelbol voor Unreal Engine 5.6, 5.7 en 5.8. Elk spiegeltje werpt zijn eigen straal in de haze. Gemaakt door een lichtontwerper. Verkrijgbaar op Fab.">
+    <meta name="description" content="Een fysisch correcte, via DMX bestuurde spiegelbol voor Unreal Engine 5.6, 5.7 en 5.8. Elk spiegeltje werpt zijn eigen straal in de haze. Gemaakt door een lichtontwerper. Verkrijgbaar op Fab.">
     <meta name="theme-color" content="#050505">
     <link rel="icon" type="image/svg+xml" href="../images/logo-mark.svg">
     <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.png">
@@ -21,7 +21,7 @@
     <link rel="alternate" hreflang="x-default" href="https://vanengelandt.net/mirrorball.html">
     <meta property="og:url" content="https://vanengelandt.net/nl/mirrorball.html">
     <meta property="og:title" content="PVE Mirror Ball System | DMX-spiegelbolplugin voor Unreal Engine | VanEngelandt.NET">
-    <meta property="og:description" content="Een fysiek correcte, via DMX bestuurde spiegelbol voor Unreal Engine 5.6, 5.7 en 5.8. Elk spiegeltje werpt zijn eigen straal in de haze. Gemaakt door een lichtontwerper. Verkrijgbaar op Fab.">
+    <meta property="og:description" content="Een fysisch correcte, via DMX bestuurde spiegelbol voor Unreal Engine 5.6, 5.7 en 5.8. Elk spiegeltje werpt zijn eigen straal in de haze. Gemaakt door een lichtontwerper. Verkrijgbaar op Fab.">
     <meta property="og:locale" content="nl_BE">
     <meta property="og:locale:alternate" content="en_GB">
     <meta property="og:locale:alternate" content="fr_BE">
@@ -54,6 +54,7 @@
 
         /* Big Fab button */
         .btn-fab { padding: 20px 38px; font-size: .86rem; }
+        @media (max-width: 420px) { .btn-fab { padding: 18px 20px; font-size: .74rem; letter-spacing: .1em; } }
         .btn-fab .fab-mark { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 6px; background: #120d04; color: var(--gold-light); font: 900 .78rem/1 var(--sans); font-stretch: var(--wide); letter-spacing: 0; }
 
         /* ---------- Video ---------- */
@@ -153,7 +154,7 @@
             <div class="container">
                 <span class="eyebrow" data-i18n="mb.eyebrow">Unreal Engine-plugin &middot; Nu op Fab</span>
                 <h1>PVE Mirror Ball <em>System</em></h1>
-                <p class="lead" data-i18n="mb.lead">Een fysiek correcte spiegelbol voor Unreal Engine, gemaakt door een lichtontwerper. De pinspot raakt de bol en elk spiegeltje werpt zijn eigen straal in de haze, zodat de lichtvlekjes precies vallen waar echt licht zou vallen. Bedien hem live vanaf je lichttafel via DMX.</p>
+                <p class="lead" data-i18n="mb.lead">Een fysisch correcte spiegelbol voor Unreal Engine, gemaakt door een lichtontwerper. De pinspot raakt de bol en elk spiegeltje werpt zijn eigen straal in de haze, zodat de lichtvlekjes precies vallen waar echt licht zou vallen. Bedien hem live vanaf uw lichttafel via DMX.</p>
                 <div class="p-ctas">
                     <a href="https://www.fab.com/listings/8a78c392-fe46-4fb5-a8b2-a892cb195e57" class="btn btn-gold btn-fab" target="_blank" rel="noopener">
                         <span class="fab-mark" aria-hidden="true">F</span>
@@ -181,7 +182,7 @@
                     <h2 data-i18n="mb.trailerTitle">Zie hem <em>in actie</em></h2>
                 </div>
                 <div class="video">
-                    <iframe src="https://www.youtube-nocookie.com/embed/od15P0r3vtI" title="PVE Mirror Ball System trailer" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+                    <iframe src="https://www.youtube-nocookie.com/embed/Bx4BOYJnUG0" title="PVE Mirror Ball System 1.3 trailer" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
                 </div>
             </div>
         </section>
@@ -191,15 +192,18 @@
                 <div class="section-head">
                     <span class="eyebrow" data-i18n="mb.navFeatures">Functies</span>
                     <h2 data-i18n="mb.featTitle">Echt licht, <em>spiegel per spiegel</em></h2>
-                    <p class="lead" data-i18n="mb.featLead">Geen textuur of nepprojectie: de reflecties worden per spiegeltje berekend en tot in je level getraceerd.</p>
+                    <p class="lead" data-i18n="mb.featLead">Geen textuur of nepprojectie: de reflecties worden per spiegeltje berekend en tot in uw level getraceerd.</p>
                 </div>
                 <div class="f-grid">
                     <article class="f-card"><span class="num">01</span><h3 data-i18n="mb.f1t">Reflectie per spiegeltje</h3><p data-i18n="mb.f1">Zo'n 1800 spiegeltjes en tot 3000 reflectiestralen. Elke straal wordt getraceerd, zodat de vierkante lichtvlekjes correct landen op muren, vloeren, truss en mensen.</p></article>
                     <article class="f-card"><span class="num">02</span><h3 data-i18n="mb.f2t">Lichtbundels in haze</h3><p data-i18n="mb.f2">Honderden scherpe stralen die door de ruimte draaien, met één Haze Amount-schuif voor de look.</p></article>
-                    <article class="f-card"><span class="num">03</span><h3 data-i18n="mb.f3t">Realistische pinspot</h3><p data-i18n="mb.f3">Een pinspot in een hangende beugel met afstand, hoogte, zoom, RGB-kleur, strobe, lensgloed en hotspot. Objecten in de bundel houden het licht echt tegen.</p></article>
-                    <article class="f-card"><span class="num">04</span><h3 data-i18n="mb.f4t">Volledige DMX-sturing</h3><p data-i18n="mb.f4">8 kanalen via Art-Net of sACN: dimmer, rotatie, rood, groen, blauw, strobe, zoom en kettinglengte. GDTF-bestand inbegrepen. Getest met ChamSys MagicQ.</p></article>
+                    <article class="f-card"><span class="num">03</span><h3 data-i18n="mb.f3t">Realistische pinspots</h3><p data-i18n="mb.f3">Tot 4 pinspots, elk een volwaardig armatuur met eigen richting, afstand, hoogte, zoom, RGB-kleur, dimmer en strobe. Objecten in de bundel houden het licht echt tegen.</p></article>
+                    <article class="f-card"><span class="num">04</span><h3 data-i18n="mb.f4t">Volledige DMX-sturing</h3><p data-i18n="mb.f4">8 of 26 kanalen via Art-Net of sACN: dimmer, rotatie, RGB, strobe, zoom en kettinglengte, plus de extra pinspots in de modus met 26 kanalen. Met fixture patch via de DMX Library, MVR-import en een GDTF-bestand. Getest met ChamSys MagicQ.</p></article>
                     <article class="f-card"><span class="num">05</span><h3 data-i18n="mb.f5t">Gemotoriseerde kettingtakel</h3><p data-i18n="mb.f5">Een motor met echte kettingschakels laat de bol vloeiend zakken en stijgen: met de hand, in Sequencer of via DMX.</p></article>
                     <article class="f-card"><span class="num">06</span><h3 data-i18n="mb.f6t">Klaar voor productie</h3><p data-i18n="mb.f6">Elke showparameter is te keyen in Sequencer voor strakke renders met Movie Render Queue. Werkt in verpakte Windows-builds en is geoptimaliseerd voor alle CPU-kernen.</p></article>
+                    <article class="f-card"><span class="num">07</span><h3 data-i18n="mb.f7t">SuperStage-ondersteuning</h3><p data-i18n="mb.f7">Richt een SuperStage moving head of wash op de bol en die maakt eigen stralen en lichtvlekjes, in de eigen kleur. Geen extra instellingen nodig, en SuperStage blijft optioneel.</p></article>
+                    <article class="f-card"><span class="num">08</span><h3 data-i18n="mb.f8t">Elk licht, elke kleur</h3><p data-i18n="mb.f8">Elke spotlight in uw level die de bol raakt, maakt stralen en lichtvlekjes in de eigen kleur. Meerdere kleuren tegelijk op één bol.</p></article>
+                    <article class="f-card"><span class="num">09</span><h3 data-i18n="mb.f9t">Kwaliteitspresets</h3><p data-i18n="mb.f9">Low, Medium, High en Cinematic: met één instelling gaat u van lichte hardware tot filmrenders.</p></article>
                 </div>
             </div>
         </section>
@@ -243,8 +247,8 @@
                     <div class="spec"><small data-i18n="mb.s1">Engine</small><span>Unreal Engine 5.6, 5.7, 5.8</span></div>
                     <div class="spec"><small data-i18n="mb.s2">Platform</small><span>Windows (Win64)</span></div>
                     <div class="spec"><small data-i18n="mb.s3">Type</small><span data-i18n="mb.s3v">C++-codeplugin, 1 runtime-module</span></div>
-                    <div class="spec"><small data-i18n="mb.s4">DMX</small><span data-i18n="mb.s4v">8 kanalen, Art-Net / sACN</span></div>
-                    <div class="spec"><small data-i18n="mb.s5">Inhoud</small><span data-i18n="mb.s5v">4 materialen, 2 meshes, voorbeeldmap</span></div>
+                    <div class="spec"><small data-i18n="mb.s4">DMX</small><span data-i18n="mb.s4v">8 of 26 kanalen, Art-Net / sACN</span></div>
+                    <div class="spec"><small data-i18n="mb.s5">Inhoud</small><span data-i18n="mb.s5v">5 materialen, 2 meshes, voorbeeldmap</span></div>
                     <div class="spec"><small data-i18n="mb.s6">Extra's</small><span data-i18n="mb.s6v">GDTF-bestand, cameraregie, vliegmodus</span></div>
                     <div class="spec"><small data-i18n="mb.s7">Workflow</small><span>Sequencer &amp; Movie Render Queue</span></div>
                     <div class="spec"><small data-i18n="mb.s8">Documentatie</small><span><a href="https://drive.google.com/file/d/1hgyGduXK-wFpfZDuhUGO9B26YFg5Yp1X/view" target="_blank" rel="noopener" style="color: var(--gold-light)" data-i18n="mb.s8v">Handleiding (pdf)</a></span></div>
@@ -256,7 +260,7 @@
             <div class="container">
                 <div class="cta-panel">
                     <span class="eyebrow" data-i18n="mb.ctaEyebrow">Nu beschikbaar</span>
-                    <h2 style="margin-top: 22px" data-i18n="mb.ctaTitle">Breng de spiegelbol naar <em>jouw show</em>.</h2>
+                    <h2 style="margin-top: 22px" data-i18n="mb.ctaTitle">Breng de spiegelbol naar <em>uw show</em>.</h2>
                     <p data-i18n="mb.ctaText">Installeer hem via Fab met de Epic Games Launcher, kant-en-klaar gecompileerd, zonder Visual Studio.</p>
                     <a href="https://www.fab.com/listings/8a78c392-fe46-4fb5-a8b2-a892cb195e57" class="btn btn-gold btn-fab" target="_blank" rel="noopener">
                         <span class="fab-mark" aria-hidden="true">F</span>
@@ -276,6 +280,7 @@
                 <a href="index.html" data-i18n="mb.home">Home</a>
                 <a href="index.html#services" data-i18n="nav.services">Diensten</a>
                 <a href="verkoopsvoorwaarden.html" data-i18n="nav.terms">Verkoopvoorwaarden</a>
+                <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
                 <a href="#" data-i18n="footer.top">Naar boven</a>
             </div>
         </div>
@@ -300,6 +305,6 @@
         lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
         document.addEventListener('keydown', e => { if (!lb.open) return; if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); });
     </script>
-    <script src="../js/i18n.js?v=aaf9c6ff"></script>
+    <script src="../js/i18n.js?v=055e6471"></script>
 </body>
 </html>

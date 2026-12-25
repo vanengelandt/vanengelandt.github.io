@@ -181,6 +181,66 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vanengelandt.net/mirrorball.html"/>
   </url>
   <url>
+    <loc>https://vanengelandt.net/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vanengelandt.net/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://vanengelandt.net/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vanengelandt.net/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vanengelandt.net/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://vanengelandt.net/th/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vanengelandt.net/vi/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vanengelandt.net/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://vanengelandt.net/nl/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vanengelandt.net/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://vanengelandt.net/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vanengelandt.net/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vanengelandt.net/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://vanengelandt.net/th/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vanengelandt.net/vi/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vanengelandt.net/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://vanengelandt.net/fr/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vanengelandt.net/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://vanengelandt.net/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vanengelandt.net/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vanengelandt.net/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://vanengelandt.net/th/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vanengelandt.net/vi/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vanengelandt.net/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://vanengelandt.net/zh/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vanengelandt.net/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://vanengelandt.net/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vanengelandt.net/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vanengelandt.net/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://vanengelandt.net/th/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vanengelandt.net/vi/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vanengelandt.net/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://vanengelandt.net/th/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vanengelandt.net/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://vanengelandt.net/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vanengelandt.net/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vanengelandt.net/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://vanengelandt.net/th/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vanengelandt.net/vi/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vanengelandt.net/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://vanengelandt.net/vi/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vanengelandt.net/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://vanengelandt.net/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vanengelandt.net/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vanengelandt.net/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://vanengelandt.net/th/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vanengelandt.net/vi/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vanengelandt.net/privacy.html"/>
+  </url>
+  <url>
     <loc>https://vanengelandt.net/blog/beyond-performer-console.html</loc>
   </url>
   <url>
