@@ -25,3 +25,7 @@ GitHub runs these checks on every pull request (`.github/workflows/check.yml`). 
     node _build/check-layout.js        every page in a browser on four screen sizes
 
 The address, VAT number, IBAN and email are written at the top of `_build/check.py`. Change them there first if they ever change.
+
+# Photo in "About"
+
+Replace `images/about/peter-at-the-desk-1200.jpg` (1200x1500) and `peter-at-the-desk-700.jpg` (700x875). Remove the location data from a phone photo first.

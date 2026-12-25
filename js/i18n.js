@@ -130,6 +130,7 @@
 
             'about.eyebrow': 'About',
             'about.title': 'Peter Van Engelandt',
+            'about.alt': 'Peter Van Engelandt at the lighting desk, with the stage behind',
             'about.p1': 'I am an independent lighting, laser and video specialist based in Wevelgem, Belgium, working with event agencies, venues, production companies and organisations throughout Belgium and beyond.',
             'about.p2': 'My workflow is built on industry-standard tools: <strong>grandMA3</strong> and <strong>ChamSys MQ500M+</strong> consoles for control, <strong>Pangolin Beyond Ultimate</strong> for laser, <strong>Resolume Arena</strong> for video, and <strong>Vectorworks</strong>, <strong>Capture</strong> and <strong>Unreal Engine&nbsp;5</strong> with <strong>Yunsio SuperStage</strong> for design and previsualisation.',
             'about.p3': 'Every project starts with listening. By understanding the purpose of your event, I create visual experiences that elevate the atmosphere, put the spotlight where it belongs and run with complete technical reliability.',
@@ -298,6 +299,7 @@
 
             'about.eyebrow': 'Over mij',
             'about.title': 'Peter Van Engelandt',
+            'about.alt': 'Peter Van Engelandt aan de lichttafel, met het podium op de achtergrond',
             'about.p1': 'Ik ben een zelfstandig specialist in licht, laser en video, gevestigd in Wevelgem. Ik werk voor eventbureaus, locaties, productiehuizen en organisaties in heel België en daarbuiten.',
             'about.p2': 'Mijn werkwijze steunt op de standaardtools uit de sector: <strong>grandMA3</strong>- en <strong>ChamSys MQ500M+</strong>-consoles voor de sturing, <strong>Pangolin Beyond Ultimate</strong> voor laser, <strong>Resolume Arena</strong> voor video, en <strong>Vectorworks</strong>, <strong>Capture</strong> en <strong>Unreal Engine&nbsp;5</strong> met <strong>Yunsio SuperStage</strong> voor ontwerp en previsualisatie.',
             'about.p3': 'Elk project begint met luisteren. Door het doel van uw evenement te begrijpen, creëer ik visuele belevingen die de sfeer versterken, de aandacht leggen waar ze hoort en technisch volledig betrouwbaar verlopen.',
@@ -466,6 +468,7 @@
 
             'about.eyebrow': 'À propos',
             'about.title': 'Peter Van Engelandt',
+            'about.alt': 'Peter Van Engelandt à la console lumière, avec la scène à l’arrière-plan',
             'about.p1': 'Spécialiste indépendant de la lumière, du laser et de la vidéo basé à Wevelgem, je travaille pour des agences événementielles, des lieux, des sociétés de production et des organisations dans toute la Belgique et au-delà.',
             'about.p2': 'Mon travail s’appuie sur les outils de référence du secteur : les consoles <strong>grandMA3</strong> et <strong>ChamSys MQ500M+</strong> pour le pilotage, <strong>Pangolin Beyond Ultimate</strong> pour le laser, <strong>Resolume Arena</strong> pour la vidéo, ainsi que <strong>Vectorworks</strong>, <strong>Capture</strong> et <strong>Unreal Engine&nbsp;5</strong> avec <strong>Yunsio SuperStage</strong> pour la conception et la prévisualisation.',
             'about.p3': 'Chaque projet commence par l’écoute. En comprenant la finalité de votre événement, je crée des expériences visuelles qui subliment l’atmosphère, placent la lumière là où elle doit être et se déroulent avec une fiabilité technique totale.',
@@ -633,6 +636,7 @@
             'w7.title': '在 MagicQ MQ500M+ 上编程',
             'about.eyebrow': '关于',
             'about.title': 'Peter Van Engelandt',
+            'about.alt': 'Peter Van Engelandt 在灯光控台前，背景是舞台',
             'about.p1': '我是一名常驻比利时 Wevelgem 的独立灯光、激光与视频专家，服务于比利时及其他国家和地区的活动策划公司、演出场馆、制作公司与各类机构。',
             'about.p2': '我的工作流程建立在行业标准工具之上：控制方面使用 <strong>grandMA3</strong> 与 <strong>ChamSys MQ500M+</strong> 控台，激光使用 <strong>Pangolin Beyond Ultimate</strong>，视频使用 <strong>Resolume Arena</strong>，设计与预可视化则使用 <strong>Vectorworks</strong>、<strong>Capture</strong> 以及搭配 <strong>Yunsio SuperStage</strong> 的 <strong>Unreal Engine&nbsp;5</strong>。',
             'about.p3': '每个项目都从倾听开始。深入理解您活动的初衷，我才能打造出提升氛围的视觉体验，让聚光灯落在最该落的地方，并以万无一失的技术可靠性稳定运行。',
@@ -802,6 +806,7 @@
             'w7.title': 'Lập trình trên MagicQ MQ500M+',
             'about.eyebrow': 'Giới thiệu',
             'about.title': 'Peter Van Engelandt',
+            'about.alt': 'Peter Van Engelandt bên bàn điều khiển ánh sáng, phía sau là sân khấu',
             'about.p1': 'Tôi là chuyên gia ánh sáng, laser và video độc lập tại Wevelgem, Bỉ, đồng hành cùng các agency sự kiện, địa điểm tổ chức, công ty sản xuất và doanh nghiệp trên khắp nước Bỉ và quốc tế.',
             'about.p2': 'Quy trình làm việc của tôi dựa trên các công cụ chuẩn ngành: bàn điều khiển <strong>grandMA3</strong> và <strong>ChamSys MQ500M+</strong> để điều khiển, <strong>Pangolin Beyond Ultimate</strong> cho laser, <strong>Resolume Arena</strong> cho video, cùng <strong>Vectorworks</strong>, <strong>Capture</strong> và <strong>Unreal Engine&nbsp;5</strong> với <strong>Yunsio SuperStage</strong> cho thiết kế và previz.',
             'about.p3': 'Mọi dự án đều bắt đầu từ việc lắng nghe. Khi thấu hiểu mục đích sự kiện của bạn, tôi tạo nên những trải nghiệm thị giác nâng tầm bầu không khí, đưa điểm nhấn đến đúng nơi cần có và vận hành với độ tin cậy kỹ thuật tuyệt đối.',
@@ -971,6 +976,7 @@
             'w7.title': 'โปรแกรมบน MagicQ MQ500M+',
             'about.eyebrow': 'เกี่ยวกับเรา',
             'about.title': 'Peter Van Engelandt',
+            'about.alt': 'Peter Van Engelandt ที่คอนโซลไฟ โดยมีเวทีอยู่ด้านหลัง',
             'about.p1': 'ผมเป็นผู้เชี่ยวชาญอิสระด้านไลท์ติ้ง เลเซอร์ และวิดีโอ ประจำอยู่ที่ Wevelgem ประเทศเบลเยียม ทำงานร่วมกับอีเวนต์เอเจนซี สถานที่จัดงาน บริษัทโปรดักชัน และองค์กรต่าง ๆ ทั่วเบลเยียมและต่างประเทศ',
             'about.p2': 'เวิร์กโฟลว์ของผมตั้งอยู่บนเครื่องมือมาตรฐานอุตสาหกรรม ได้แก่ คอนโซล <strong>grandMA3</strong> และ <strong>ChamSys MQ500M+</strong> สำหรับการควบคุม <strong>Pangolin Beyond Ultimate</strong> สำหรับเลเซอร์ <strong>Resolume Arena</strong> สำหรับวิดีโอ และ <strong>Vectorworks</strong>, <strong>Capture</strong> และ <strong>Unreal Engine&nbsp;5</strong> ร่วมกับ <strong>Yunsio SuperStage</strong> สำหรับการออกแบบและพรีวิช่วลไลเซชัน',
             'about.p3': 'ทุกโปรเจกต์เริ่มต้นจากการรับฟัง เมื่อเข้าใจเป้าหมายของงานคุณอย่างแท้จริง ผมจึงสร้างประสบการณ์ทางภาพที่ยกระดับบรรยากาศ ส่องสปอตไลต์ไปยังจุดที่ควรโดดเด่น และขับเคลื่อนโชว์ด้วยความเสถียรทางเทคนิคอย่างสมบูรณ์',
