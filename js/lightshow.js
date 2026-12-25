@@ -344,7 +344,9 @@ void main() {
                 to = A.map((v, i) => mix(v, B[i], pk));
                 const dk = ease((since - (cue.late ? cue.late(h) : 0)) / Math.max(cue.df || 0, MIN_FADE));
                 level = mix(prev.dim(h), cue.dim(h), dk) * mix(fxLevel(prev.fx, prev.rate, h.pair, h.d, c.before), fxLevel(cue.fx, cue.rate, h.pair, h.d, since), c.fx);
-                if ('u' in a && 'u' in b) hit = { u: mix(a.u, b.u, pk), v: mix(a.v, b.v, pk) };
+                // How much of the light still lands on the logo while a head swings on or off it
+                const w = ('u' in a ? 1 - pk : 0) + ('u' in b ? pk : 0), q = F / (F + to[2]);
+                if (w > 0.001) hit = { w, u: ((to[0] - RW / 2) * q + RW / 2 - aim.x) / aim.w, v: ((to[1] - RH / 2) * q + RH / 2 - aim.y) / aim.h };
                 if (rgbK) { const q = RGB[h.last === 1 ? h.pair * 2 : h.pair]; col = colNow.map((v, i) => mix(v, q[i], rgbK)); }
             } else {
                 to = target(LOOKS[look].pos(h, t)); level = LOOKS[look].dim(h);
@@ -370,8 +372,8 @@ void main() {
         let n = 0;
         const add = (o, d, end, tan, col, lv) => { O.set([...o, end], n * 4); D.set([...d, tan], n * 4); C.set(col.map(v => v * lv), n * 3); n++; };
         for (const b of st.beams) {
-            const down = b.dir[1] > 0.01 ? (floorY - b.lens[1]) / b.dir[1] : 1e5;
-            add(b.lens, b.dir, b.hit ? b.len * 1.02 : down, spot / ref, b.col, b.level);
+            const down = b.dir[1] > 0.01 ? Math.min(6000, (floorY - b.lens[1]) / b.dir[1]) : 6000, past = b.hit ? 1 - b.hit.w : 1;
+            add(b.lens, b.dir, mix(b.len * 1.02, down, past * past), spot / ref, b.col, b.level);
         }
         for (const s of st.ups) add(s.lens, s.dir, 1e5, 0.022, colNow, s.level);
 
@@ -504,17 +506,18 @@ void main() {
         if (!w || !h) return;
         if (lit.width !== w || lit.height !== h) { lit.width = w; lit.height = h; }
         lctx.globalCompositeOperation = 'source-over';
-        lctx.fillStyle = '#000'; lctx.fillRect(0, 0, w, h);
+        lctx.fillStyle = '#424242'; lctx.fillRect(0, 0, w, h);
         lctx.globalCompositeOperation = 'lighter';
         let sum = 0;
         for (const b of st.beams) {
-            if (!b.hit || b.level < 0.004) continue;
-            sum += b.level;
+            const lv = b.hit ? b.level * b.hit.w * b.hit.w : 0;
+            if (lv < 0.004) continue;
+            sum += lv;
             lctx.save();
             lctx.translate((0.5 + b.hit.u) * w, (0.5 + b.hit.v) * h);
             lctx.rotate(Math.atan2(b.dir[1], b.dir[0])); lctx.scale(1.35, 1);   // stretched: the beam lands at an angle
             const r = w * 0.44, col = b.col.map(v => mix(v, 1, 0.22)), g = lctx.createRadialGradient(0, 0, 0, 0, 0, r);
-            g.addColorStop(0, css(col, 0.62 * b.level)); g.addColorStop(0.55, css(col, 0.42 * b.level)); g.addColorStop(1, css(col, 0));
+            g.addColorStop(0, css(col, 0.62 * lv)); g.addColorStop(0.55, css(col, 0.42 * lv)); g.addColorStop(1, css(col, 0));
             lctx.fillStyle = g; lctx.fillRect(-r, -r, r * 2, r * 2);
             lctx.restore();
         }
