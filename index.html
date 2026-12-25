@@ -169,6 +169,8 @@
         /* ---------- Virtual production video ---------- */
         .vp-video { position: relative; aspect-ratio: 16 / 9; max-width: 1040px; margin: 0 auto; border-radius: var(--radius); overflow: hidden;
             box-shadow: 0 0 0 1px var(--line), 0 50px 100px -40px rgba(0, 0, 0, .95); background: #000; }
+        .nv-credits { text-align: center; color: var(--muted); font-weight: 300; font-size: .88rem; margin: 28px auto 0; }
+        .nv-cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 28px; }
         .vp-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 
         /* ---------- Services ---------- */
@@ -356,6 +358,24 @@
                 </div>
             </div>
             <a href="#services" class="scroll-cue" aria-hidden="true" tabindex="-1"><span data-i18n="hero.scroll">Scroll</span><span></span></a>
+        </section>
+
+        <section id="new-video" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow" data-i18n="nv.eyebrow">New video &middot; Unreal Engine 5 &middot; 4K HDR</span>
+                    <h2 data-i18n="nv.title">Christmas <em>light show</em></h2>
+                    <p data-i18n="nv.text">Merry Christmas from VanEngelandt Event Services! A complete light show, programmed to the music and made in Unreal Engine: moving heads, lasers, a giant mirror ball, fireworks and a drone show above a snowy Christmas market. Watch it with the sound on.</p>
+                </div>
+                <div class="vp-video">
+                    <iframe src="https://www.youtube-nocookie.com/embed/oK-E915zh_8" title="Christmas Light Show in Unreal Engine 5" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+                </div>
+                <p class="nv-credits" data-i18n="nv.credits">Lights: SuperStage by Yunsio &middot; Mirror ball: my own PVE Mirror Ball System &middot; Music: Jingle Rave</p>
+                <div class="nv-cta">
+                    <a href="https://youtu.be/oK-E915zh_8" class="btn btn-gold" target="_blank" rel="noopener" data-i18n="nv.yt">Watch in 4K HDR on YouTube</a>
+                    <a href="mirrorball.html" class="btn btn-line" data-i18n="nv.ball">See the mirror ball plugin</a>
+                </div>
+            </div>
         </section>
 
         <section id="services" class="section services ghost-host">
@@ -854,7 +874,7 @@
             hero.addEventListener('pointerleave', () => { tilt.style.setProperty('--ry', '0deg'); tilt.style.setProperty('--rx', '0deg'); });
         }
     </script>
-    <script src="js/i18n.js?v=28981262"></script>
+    <script src="js/i18n.js?v=aaf9c6ff"></script>
     <script src="js/scroll3d.js?v=8bb88e5c"></script>
     <script src="js/work.js?v=09a75aa4" defer></script>
     <script src="js/lightshow.js?v=961a2a75" defer></script>
