@@ -1,0 +1,58 @@
+{
+ "meta.privacy": "Tuyên bố về quyền riêng tư | VanEngelandt.NET",
+ "meta.privacyDesc": "Trang web này lưu gì về bạn, và không lưu gì.",
+ "pv.title": "Tuyên bố về <em>quyền riêng tư</em>",
+ "pv.lead": "Trang web này lưu gì về bạn, và không lưu gì.",
+ "pv.updated": "Cập nhật lần cuối: 25 tháng 12 năm 2026",
+ "sections": [
+  {
+   "num": "1",
+   "title": "Người chịu trách nhiệm",
+   "paras": [
+    "VanEngelandt.NET, Peter Van Engelandt, Plaatsweg 17, 8560 Gullegem (Wevelgem), Bỉ. Mã số VAT BE0671.817.248. Câu hỏi về dữ liệu của bạn: <a href=\"mailto:info@vanengelandt.net\">info@vanengelandt.net</a>."
+   ]
+  },
+  {
+   "num": "2",
+   "title": "Thống kê truy cập",
+   "paras": [
+    "Tôi đếm lượt truy cập bằng <a href=\"https://www.goatcounter.com/help/privacy\" target=\"_blank\" rel=\"noopener\">GoatCounter</a>. Công cụ này không dùng cookie và không lưu địa chỉ IP của bạn. Tôi chỉ thấy số liệu tổng hợp như trang đã xem, quốc gia, trình duyệt và kích thước màn hình."
+   ]
+  },
+  {
+   "num": "3",
+   "title": "Video",
+   "paras": [
+    "Video đến từ YouTube ở chế độ tăng cường quyền riêng tư. Khi video tải, trình duyệt của bạn kết nối với <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google</a>. Google khi đó nhận địa chỉ IP của bạn và có thể lưu dữ liệu khi bạn phát video."
+   ]
+  },
+  {
+   "num": "4",
+   "title": "Cài đặt của bạn",
+   "paras": [
+    "Ngôn ngữ và màu ánh sáng bạn chọn được lưu trong trình duyệt của chính bạn, không gửi cho tôi. Bạn có thể xóa bằng cách xóa dữ liệu trang web trong trình duyệt."
+   ]
+  },
+  {
+   "num": "5",
+   "title": "Khi bạn liên hệ với tôi",
+   "paras": [
+    "Nếu bạn gửi email cho tôi, tôi chỉ dùng thông tin của bạn để trả lời, báo giá hoặc thực hiện công việc. Tôi không bao giờ bán thông tin đó. Tôi chỉ giữ trong thời gian cần thiết, và giữ hóa đơn theo thời hạn luật pháp Bỉ yêu cầu."
+   ]
+  },
+  {
+   "num": "6",
+   "title": "Lưu trữ web",
+   "paras": [
+    "Trang web này chạy trên <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\" target=\"_blank\" rel=\"noopener\">GitHub Pages</a>. GitHub có thể ghi lại địa chỉ IP của bạn vì lý do bảo mật."
+   ]
+  },
+  {
+   "num": "7",
+   "title": "Quyền của bạn",
+   "paras": [
+    "Bạn có thể yêu cầu xem, sửa hoặc xóa dữ liệu của mình, hoặc phản đối việc sử dụng. Hãy gửi email đến <a href=\"mailto:info@vanengelandt.net\">info@vanengelandt.net</a>. Bạn cũng có thể khiếu nại với Cơ quan Bảo vệ Dữ liệu Bỉ: <a href=\"https://www.dataprotectionauthority.be\" target=\"_blank\" rel=\"noopener\">dataprotectionauthority.be</a>."
+   ]
+  }
+ ]
+}

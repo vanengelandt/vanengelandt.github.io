@@ -54,6 +54,7 @@
 
         /* Big Fab button */
         .btn-fab { padding: 20px 38px; font-size: .86rem; }
+        @media (max-width: 420px) { .btn-fab { padding: 18px 20px; font-size: .74rem; letter-spacing: .1em; } }
         .btn-fab .fab-mark { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 6px; background: #120d04; color: var(--gold-light); font: 900 .78rem/1 var(--sans); font-stretch: var(--wide); letter-spacing: 0; }
 
         /* ---------- Video ---------- */
@@ -181,7 +182,7 @@
                     <h2 data-i18n="mb.trailerTitle">Xem nó <em>chuyển động</em></h2>
                 </div>
                 <div class="video">
-                    <iframe src="https://www.youtube-nocookie.com/embed/od15P0r3vtI" title="PVE Mirror Ball System trailer" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+                    <iframe src="https://www.youtube-nocookie.com/embed/Bx4BOYJnUG0" title="PVE Mirror Ball System 1.3 trailer" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
                 </div>
             </div>
         </section>
@@ -196,10 +197,13 @@
                 <div class="f-grid">
                     <article class="f-card"><span class="num">01</span><h3 data-i18n="mb.f1t">Phản xạ theo từng mảnh</h3><p data-i18n="mb.f1">Khoảng 1800 mảnh gương và tối đa 3000 tia phản xạ. Mỗi tia đều được dò tia, nên các đốm sáng hình mảnh gương rơi chính xác lên tường, sàn, khung truss và con người.</p></article>
                     <article class="f-card"><span class="num">02</span><h3 data-i18n="mb.f2t">Chùm sáng trong khói</h3><p data-i18n="mb.f2">Hàng trăm chùm tia sắc nét xoay khắp căn phòng, chỉ cần một thanh trượt Haze Amount để chỉnh hiệu ứng.</p></article>
-                    <article class="f-card"><span class="num">03</span><h3 data-i18n="mb.f3t">Đèn pin spot chân thực</h3><p data-i18n="mb.f3">Đèn pin spot trên giá treo với khoảng cách, độ cao, zoom, màu RGB, strobe, ánh sáng ống kính và điểm sáng. Vật thể nằm trong chùm sáng thực sự chặn ánh sáng.</p></article>
-                    <article class="f-card"><span class="num">04</span><h3 data-i18n="mb.f4t">Điều khiển DMX đầy đủ</h3><p data-i18n="mb.f4">8 kênh qua Art-Net hoặc sACN: dimmer, xoay, đỏ, xanh lá, xanh dương, strobe, zoom và độ dài xích. Kèm tệp GDTF. Đã thử nghiệm với ChamSys MagicQ.</p></article>
+                    <article class="f-card"><span class="num">03</span><h3 data-i18n="mb.f3t">Đèn pin spot chân thực</h3><p data-i18n="mb.f3">Tối đa 4 đèn pin spot, mỗi đèn là một thiết bị hoàn chỉnh với hướng, khoảng cách, độ cao, zoom, màu RGB, dimmer và strobe riêng. Vật thể nằm trong chùm sáng thực sự chặn ánh sáng.</p></article>
+                    <article class="f-card"><span class="num">04</span><h3 data-i18n="mb.f4t">Điều khiển DMX đầy đủ</h3><p data-i18n="mb.f4">8 hoặc 26 kênh qua Art-Net hoặc sACN: dimmer, xoay, RGB, strobe, zoom và độ dài xích, thêm các đèn pin spot phụ ở chế độ 26 kênh. Hỗ trợ patch qua DMX Library, nhập MVR và kèm tệp GDTF. Đã thử nghiệm với ChamSys MagicQ.</p></article>
                     <article class="f-card"><span class="num">05</span><h3 data-i18n="mb.f5t">Tời xích có động cơ</h3><p data-i18n="mb.f5">Động cơ với mắt xích thật nâng hạ quả cầu êm ái: bằng tay, trong Sequencer hoặc qua DMX.</p></article>
                     <article class="f-card"><span class="num">06</span><h3 data-i18n="mb.f6t">Sẵn sàng cho sản xuất</h3><p data-i18n="mb.f6">Mọi thông số của show đều đặt keyframe được trong Sequencer để render sạch với Movie Render Queue. Chạy được trong bản build Windows đã đóng gói, tối ưu để dùng mọi nhân CPU.</p></article>
+                    <article class="f-card"><span class="num">07</span><h3 data-i18n="mb.f7t">Hỗ trợ SuperStage</h3><p data-i18n="mb.f7">Hướng một đèn moving head hoặc wash SuperStage vào quả cầu, nó sẽ tạo tia và đốm sáng riêng với màu của chính nó. Không cần thiết lập thêm, và SuperStage là tùy chọn.</p></article>
+                    <article class="f-card"><span class="num">08</span><h3 data-i18n="mb.f8t">Mọi đèn, mọi màu</h3><p data-i18n="mb.f8">Mỗi đèn spot trong level chiếu vào quả cầu đều tạo tia và đốm sáng với màu riêng. Nhiều màu cùng lúc trên một quả cầu.</p></article>
+                    <article class="f-card"><span class="num">09</span><h3 data-i18n="mb.f9t">Preset chất lượng</h3><p data-i18n="mb.f9">Low, Medium, High và Cinematic: một thiết lập duy nhất, từ máy cấu hình nhẹ đến render phim.</p></article>
                 </div>
             </div>
         </section>
@@ -243,8 +247,8 @@
                     <div class="spec"><small data-i18n="mb.s1">Engine</small><span>Unreal Engine 5.6, 5.7, 5.8</span></div>
                     <div class="spec"><small data-i18n="mb.s2">Nền tảng</small><span>Windows (Win64)</span></div>
                     <div class="spec"><small data-i18n="mb.s3">Loại</small><span data-i18n="mb.s3v">Plugin mã C++, 1 module runtime</span></div>
-                    <div class="spec"><small data-i18n="mb.s4">DMX</small><span data-i18n="mb.s4v">8 kênh, Art-Net / sACN</span></div>
-                    <div class="spec"><small data-i18n="mb.s5">Nội dung</small><span data-i18n="mb.s5v">4 vật liệu, 2 mesh, bản đồ mẫu</span></div>
+                    <div class="spec"><small data-i18n="mb.s4">DMX</small><span data-i18n="mb.s4v">8 hoặc 26 kênh, Art-Net / sACN</span></div>
+                    <div class="spec"><small data-i18n="mb.s5">Nội dung</small><span data-i18n="mb.s5v">5 vật liệu, 2 mesh, bản đồ mẫu</span></div>
                     <div class="spec"><small data-i18n="mb.s6">Bổ sung</small><span data-i18n="mb.s6v">Tệp GDTF, đạo diễn camera, chế độ bay</span></div>
                     <div class="spec"><small data-i18n="mb.s7">Quy trình</small><span>Sequencer &amp; Movie Render Queue</span></div>
                     <div class="spec"><small data-i18n="mb.s8">Tài liệu</small><span><a href="https://drive.google.com/file/d/1hgyGduXK-wFpfZDuhUGO9B26YFg5Yp1X/view" target="_blank" rel="noopener" style="color: var(--gold-light)" data-i18n="mb.s8v">Hướng dẫn sử dụng (PDF)</a></span></div>
@@ -276,6 +280,7 @@
                 <a href="index.html" data-i18n="mb.home">Trang chủ</a>
                 <a href="index.html#services" data-i18n="nav.services">Dịch vụ</a>
                 <a href="verkoopsvoorwaarden.html" data-i18n="nav.terms">Điều khoản</a>
+                <a href="privacy.html" data-i18n="nav.privacy">Quyền riêng tư</a>
                 <a href="#" data-i18n="footer.top">Lên đầu trang</a>
             </div>
         </div>
@@ -300,6 +305,6 @@
         lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
         document.addEventListener('keydown', e => { if (!lb.open) return; if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); });
     </script>
-    <script src="../js/i18n.js?v=28981262"></script>
+    <script src="../js/i18n.js?v=69da4659"></script>
 </body>
 </html>

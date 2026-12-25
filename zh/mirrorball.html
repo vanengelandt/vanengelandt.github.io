@@ -54,6 +54,7 @@
 
         /* Big Fab button */
         .btn-fab { padding: 20px 38px; font-size: .86rem; }
+        @media (max-width: 420px) { .btn-fab { padding: 18px 20px; font-size: .74rem; letter-spacing: .1em; } }
         .btn-fab .fab-mark { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 6px; background: #120d04; color: var(--gold-light); font: 900 .78rem/1 var(--sans); font-stretch: var(--wide); letter-spacing: 0; }
 
         /* ---------- Video ---------- */
@@ -181,7 +182,7 @@
                     <h2 data-i18n="mb.trailerTitle">看它<em>动起来</em></h2>
                 </div>
                 <div class="video">
-                    <iframe src="https://www.youtube-nocookie.com/embed/od15P0r3vtI" title="PVE Mirror Ball System trailer" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+                    <iframe src="https://www.youtube-nocookie.com/embed/Bx4BOYJnUG0" title="PVE Mirror Ball System 1.3 trailer" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
                 </div>
             </div>
         </section>
@@ -196,10 +197,13 @@
                 <div class="f-grid">
                     <article class="f-card"><span class="num">01</span><h3 data-i18n="mb.f1t">逐片反射</h3><p data-i18n="mb.f1">约 1800 块镜片，最多 3000 道反射光线。每道光线都经过射线追踪，方形光斑会准确落在墙面、地面、桁架和人身上。</p></article>
                     <article class="f-card"><span class="num">02</span><h3 data-i18n="mb.f2t">烟雾中的光束</h3><p data-i18n="mb.f2">数百道清晰的光束在空间中旋转，只需一个 Haze Amount 滑块即可调整效果。</p></article>
-                    <article class="f-card"><span class="num">03</span><h3 data-i18n="mb.f3t">逼真的 Pin Spot</h3><p data-i18n="mb.f3">悬挂式支架上的 Pin Spot 灯具，可调距离、高度、变焦、RGB 颜色、频闪、镜头光晕和高光点。光束中的物体会真实地遮挡光线。</p></article>
-                    <article class="f-card"><span class="num">04</span><h3 data-i18n="mb.f4t">完整的 DMX 控制</h3><p data-i18n="mb.f4">通过 Art-Net 或 sACN 使用 8 个通道：调光、旋转、红、绿、蓝、频闪、变焦和链条长度。附带 GDTF 文件，已用 ChamSys MagicQ 测试。</p></article>
+                    <article class="f-card"><span class="num">03</span><h3 data-i18n="mb.f3t">逼真的 Pin Spot</h3><p data-i18n="mb.f3">最多 4 盏 Pin Spot，每盏都是完整的灯具，拥有独立的方向、距离、高度、变焦、RGB 颜色、调光和频闪。光束中的物体会真实地遮挡光线。</p></article>
+                    <article class="f-card"><span class="num">04</span><h3 data-i18n="mb.f4t">完整的 DMX 控制</h3><p data-i18n="mb.f4">通过 Art-Net 或 sACN 使用 8 或 26 个通道：调光、旋转、RGB、频闪、变焦和链条长度，26 通道模式还可控制额外的 Pin Spot。支持 DMX Library 灯具配接和 MVR 导入，附带 GDTF 文件，已用 ChamSys MagicQ 测试。</p></article>
                     <article class="f-card"><span class="num">05</span><h3 data-i18n="mb.f5t">电动链条葫芦</h3><p data-i18n="mb.f5">带真实链环的电机平稳地升降镜面球：可手动操作，也可在 Sequencer 中或通过 DMX 控制。</p></article>
                     <article class="f-card"><span class="num">06</span><h3 data-i18n="mb.f6t">可直接用于制作</h3><p data-i18n="mb.f6">每个演出参数都可在 Sequencer 中设置关键帧，用 Movie Render Queue 输出干净的渲染。支持打包后的 Windows 版本，并针对所有 CPU 核心进行了优化。</p></article>
+                    <article class="f-card"><span class="num">07</span><h3 data-i18n="mb.f7t">支持 SuperStage</h3><p data-i18n="mb.f7">把 SuperStage 摇头灯或染色灯对准镜面球，它就会以自己的颜色产生光束和光斑。无需额外设置，SuperStage 为可选项。</p></article>
+                    <article class="f-card"><span class="num">08</span><h3 data-i18n="mb.f8t">任意灯光，任意颜色</h3><p data-i18n="mb.f8">关卡中每一盏照到球体的聚光灯都会以自己的颜色产生光束和光斑。一个球上可同时呈现多种颜色。</p></article>
+                    <article class="f-card"><span class="num">09</span><h3 data-i18n="mb.f9t">画质预设</h3><p data-i18n="mb.f9">Low、Medium、High 和 Cinematic：一个设置即可从轻量硬件切换到电影级渲染。</p></article>
                 </div>
             </div>
         </section>
@@ -243,8 +247,8 @@
                     <div class="spec"><small data-i18n="mb.s1">引擎</small><span>Unreal Engine 5.6, 5.7, 5.8</span></div>
                     <div class="spec"><small data-i18n="mb.s2">平台</small><span>Windows (Win64)</span></div>
                     <div class="spec"><small data-i18n="mb.s3">类型</small><span data-i18n="mb.s3v">C++ 代码插件，1 个运行时模块</span></div>
-                    <div class="spec"><small data-i18n="mb.s4">DMX</small><span data-i18n="mb.s4v">8 个通道，Art-Net / sACN</span></div>
-                    <div class="spec"><small data-i18n="mb.s5">内容</small><span data-i18n="mb.s5v">4 个材质、2 个网格、示例地图</span></div>
+                    <div class="spec"><small data-i18n="mb.s4">DMX</small><span data-i18n="mb.s4v">8 或 26 个通道，Art-Net / sACN</span></div>
+                    <div class="spec"><small data-i18n="mb.s5">内容</small><span data-i18n="mb.s5v">5 个材质、2 个网格、示例地图</span></div>
                     <div class="spec"><small data-i18n="mb.s6">附加功能</small><span data-i18n="mb.s6v">GDTF 文件、摄像机导演、飞行模式</span></div>
                     <div class="spec"><small data-i18n="mb.s7">工作流程</small><span>Sequencer &amp; Movie Render Queue</span></div>
                     <div class="spec"><small data-i18n="mb.s8">文档</small><span><a href="https://drive.google.com/file/d/1hgyGduXK-wFpfZDuhUGO9B26YFg5Yp1X/view" target="_blank" rel="noopener" style="color: var(--gold-light)" data-i18n="mb.s8v">用户指南（PDF）</a></span></div>
@@ -276,6 +280,7 @@
                 <a href="index.html" data-i18n="mb.home">首页</a>
                 <a href="index.html#services" data-i18n="nav.services">服务</a>
                 <a href="verkoopsvoorwaarden.html" data-i18n="nav.terms">销售条款</a>
+                <a href="privacy.html" data-i18n="nav.privacy">隐私</a>
                 <a href="#" data-i18n="footer.top">返回顶部</a>
             </div>
         </div>
@@ -300,6 +305,6 @@
         lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
         document.addEventListener('keydown', e => { if (!lb.open) return; if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); });
     </script>
-    <script src="../js/i18n.js?v=28981262"></script>
+    <script src="../js/i18n.js?v=69da4659"></script>
 </body>
 </html>

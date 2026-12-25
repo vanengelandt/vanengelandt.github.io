@@ -1,0 +1,58 @@
+{
+ "meta.privacy": "Privacyverklaring | VanEngelandt.NET",
+ "meta.privacyDesc": "Wat deze website over u bewaart, en wat niet.",
+ "pv.title": "Privacy<em>verklaring</em>",
+ "pv.lead": "Wat deze website over u bewaart, en wat niet.",
+ "pv.updated": "Laatst bijgewerkt: 25 december 2026",
+ "sections": [
+  {
+   "num": "1",
+   "title": "Wie is verantwoordelijk",
+   "paras": [
+    "VanEngelandt.NET, Peter Van Engelandt, Plaatsweg 17, 8560 Gullegem (Wevelgem), België. Btw BE0671.817.248. Vragen over uw gegevens: <a href=\"mailto:info@vanengelandt.net\">info@vanengelandt.net</a>."
+   ]
+  },
+  {
+   "num": "2",
+   "title": "Bezoekersstatistieken",
+   "paras": [
+    "Ik tel bezoeken met <a href=\"https://www.goatcounter.com/help/privacy\" target=\"_blank\" rel=\"noopener\">GoatCounter</a>. Dat gebruikt geen cookies en bewaart uw IP-adres niet. Ik zie alleen totalen, zoals bekeken pagina’s, land, browser en schermgrootte."
+   ]
+  },
+  {
+   "num": "3",
+   "title": "Video’s",
+   "paras": [
+    "De video’s komen van YouTube, in de modus met verbeterde privacy. Wanneer een video laadt, maakt uw browser verbinding met <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google</a>. Google ontvangt dan uw IP-adres en kan gegevens opslaan wanneer u de video afspeelt."
+   ]
+  },
+  {
+   "num": "4",
+   "title": "Uw instellingen",
+   "paras": [
+    "Uw taal en lichtkleur worden in uw eigen browser bewaard. Ze worden niet naar mij gestuurd. U verwijdert ze door de sitegegevens in uw browser te wissen."
+   ]
+  },
+  {
+   "num": "5",
+   "title": "Als u contact opneemt",
+   "paras": [
+    "Als u mij een e-mail stuurt, gebruik ik uw gegevens alleen om te antwoorden, een offerte te maken of de opdracht uit te voeren. Ik verkoop ze nooit. Ik bewaar ze zolang dat daarvoor nodig is, en facturen zolang de Belgische wet dat vraagt."
+   ]
+  },
+  {
+   "num": "6",
+   "title": "Hosting",
+   "paras": [
+    "Deze site draait op <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\" target=\"_blank\" rel=\"noopener\">GitHub Pages</a>. GitHub kan uw IP-adres registreren voor de beveiliging."
+   ]
+  },
+  {
+   "num": "7",
+   "title": "Uw rechten",
+   "paras": [
+    "U kunt vragen om uw gegevens in te kijken, te verbeteren of te wissen, of bezwaar maken tegen het gebruik ervan. Mail naar <a href=\"mailto:info@vanengelandt.net\">info@vanengelandt.net</a>. U kunt ook een klacht indienen bij de Gegevensbeschermingsautoriteit: <a href=\"https://www.dataprotectionauthority.be\" target=\"_blank\" rel=\"noopener\">dataprotectionauthority.be</a>."
+   ]
+  }
+ ]
+}

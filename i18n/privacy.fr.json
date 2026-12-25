@@ -1,0 +1,58 @@
+{
+ "meta.privacy": "Déclaration de confidentialité | VanEngelandt.NET",
+ "meta.privacyDesc": "Ce que ce site conserve à votre sujet, et ce qu’il ne conserve pas.",
+ "pv.title": "Déclaration de <em>confidentialité</em>",
+ "pv.lead": "Ce que ce site conserve à votre sujet, et ce qu’il ne conserve pas.",
+ "pv.updated": "Dernière mise à jour : 25 décembre 2026",
+ "sections": [
+  {
+   "num": "1",
+   "title": "Responsable",
+   "paras": [
+    "VanEngelandt.NET, Peter Van Engelandt, Plaatsweg 17, 8560 Gullegem (Wevelgem), Belgique. TVA BE0671.817.248. Questions sur vos données : <a href=\"mailto:info@vanengelandt.net\">info@vanengelandt.net</a>."
+   ]
+  },
+  {
+   "num": "2",
+   "title": "Statistiques de visite",
+   "paras": [
+    "Je compte les visites avec <a href=\"https://www.goatcounter.com/help/privacy\" target=\"_blank\" rel=\"noopener\">GoatCounter</a>, qui n’utilise pas de cookies et ne conserve pas votre adresse IP. Je vois uniquement des totaux : pages vues, pays, navigateur et taille d’écran."
+   ]
+  },
+  {
+   "num": "3",
+   "title": "Vidéos",
+   "paras": [
+    "Les vidéos viennent de YouTube, en mode de confidentialité avancé. Lorsqu’une vidéo se charge, votre navigateur se connecte à <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google</a>, qui reçoit alors votre adresse IP et peut enregistrer des données lorsque vous lancez la vidéo."
+   ]
+  },
+  {
+   "num": "4",
+   "title": "Vos réglages",
+   "paras": [
+    "Votre langue et la couleur de la lumière sont enregistrées dans votre propre navigateur. Elles ne me sont pas envoyées. Vous pouvez les supprimer en effaçant les données du site dans votre navigateur."
+   ]
+  },
+  {
+   "num": "5",
+   "title": "Lorsque vous me contactez",
+   "paras": [
+    "Si vous m’envoyez un e-mail, j’utilise vos données uniquement pour vous répondre, établir un devis ou réaliser la mission. Je ne les vends jamais. Je les conserve le temps nécessaire, et les factures aussi longtemps que la loi belge l’exige."
+   ]
+  },
+  {
+   "num": "6",
+   "title": "Hébergement",
+   "paras": [
+    "Ce site est hébergé sur <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\" target=\"_blank\" rel=\"noopener\">GitHub Pages</a>. GitHub peut enregistrer votre adresse IP pour des raisons de sécurité."
+   ]
+  },
+  {
+   "num": "7",
+   "title": "Vos droits",
+   "paras": [
+    "Vous pouvez demander à consulter, corriger ou supprimer vos données, ou vous opposer à leur utilisation. Écrivez à <a href=\"mailto:info@vanengelandt.net\">info@vanengelandt.net</a>. Vous pouvez aussi introduire une plainte auprès de l’Autorité de protection des données : <a href=\"https://www.dataprotectionauthority.be\" target=\"_blank\" rel=\"noopener\">dataprotectionauthority.be</a>."
+   ]
+  }
+ ]
+}

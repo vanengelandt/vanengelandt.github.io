@@ -1,0 +1,58 @@
+{
+ "meta.privacy": "隐私声明 | VanEngelandt.NET",
+ "meta.privacyDesc": "本网站会保存哪些与您有关的信息，以及不会保存哪些。",
+ "pv.title": "隐私<em>声明</em>",
+ "pv.lead": "本网站会保存哪些与您有关的信息，以及不会保存哪些。",
+ "pv.updated": "最后更新：2026年12月25日",
+ "sections": [
+  {
+   "num": "1",
+   "title": "负责人",
+   "paras": [
+    "VanEngelandt.NET，Peter Van Engelandt，Plaatsweg 17, 8560 Gullegem (Wevelgem)，比利时。增值税号 BE0671.817.248。有关您数据的问题：<a href=\"mailto:info@vanengelandt.net\">info@vanengelandt.net</a>。"
+   ]
+  },
+  {
+   "num": "2",
+   "title": "访问统计",
+   "paras": [
+    "我使用 <a href=\"https://www.goatcounter.com/help/privacy\" target=\"_blank\" rel=\"noopener\">GoatCounter</a> 统计访问量。它不使用 Cookie，也不保存您的 IP 地址。我只能看到汇总数据，例如浏览的页面、国家、浏览器和屏幕尺寸。"
+   ]
+  },
+  {
+   "num": "3",
+   "title": "视频",
+   "paras": [
+    "视频来自 YouTube 的隐私增强模式。视频加载时，您的浏览器会连接到 <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google</a>，Google 会收到您的 IP 地址，并可能在您播放视频时保存数据。"
+   ]
+  },
+  {
+   "num": "4",
+   "title": "您的设置",
+   "paras": [
+    "您选择的语言和灯光颜色保存在您自己的浏览器中，不会发送给我。清除浏览器中的网站数据即可删除。"
+   ]
+  },
+  {
+   "num": "5",
+   "title": "当您联系我时",
+   "paras": [
+    "如果您给我发送电子邮件，我只会将您的信息用于回复、报价或执行工作，绝不会出售。我只在必要的时间内保存这些信息，发票则按比利时法律要求的期限保存。"
+   ]
+  },
+  {
+   "num": "6",
+   "title": "托管",
+   "paras": [
+    "本网站托管在 <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\" target=\"_blank\" rel=\"noopener\">GitHub Pages</a> 上。出于安全原因，GitHub 可能会记录您的 IP 地址。"
+   ]
+  },
+  {
+   "num": "7",
+   "title": "您的权利",
+   "paras": [
+    "您可以要求查看、更正或删除您的数据，或反对使用这些数据。请发送邮件至 <a href=\"mailto:info@vanengelandt.net\">info@vanengelandt.net</a>。您也可以向比利时数据保护局投诉：<a href=\"https://www.dataprotectionauthority.be\" target=\"_blank\" rel=\"noopener\">dataprotectionauthority.be</a>。"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+name: Check website
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: pip install markdown==3.11.5 beautifulsoup4==4.15.0
+      - name: Pages are built from their sources
+        run: |
+          python3 _build/blog.py
+          python3 _build/build.py
+          git add -A
+          git diff --cached --exit-code --stat || { echo "Run python3 _build/blog.py and python3 _build/build.py, then commit the result."; exit 1; }
+      - name: Links, translations and company details
+        run: python3 _build/check.py
+      - name: Layout on desktop, tablet and phone
+        run: |
+          npm install --no-save --no-package-lock playwright@1.63.0
+          npx playwright install --with-deps chromium
+          node _build/check-layout.js
