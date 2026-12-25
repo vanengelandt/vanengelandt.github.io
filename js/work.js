@@ -12,7 +12,7 @@
     const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
     const pad = n => String(n).padStart(2, '0');
 
-    let centers = [], step = 1, ticking = false, active = -1;
+    let centers = [], step = 1, raf = 0, last = 0, active = -1, now = null;
 
     function measure() {
         track.style.setProperty('--x', '0px');
@@ -20,17 +20,24 @@
         step = shots.length > 1 ? centers[1] - centers[0] : 1;
     }
 
-    function update() {
-        ticking = false;
-        const r = section.getBoundingClientRect();
-        const travel = section.offsetHeight - innerHeight;
-        const p = clamp(-r.top / travel, 0, 1);
+    const target = () => clamp(-section.getBoundingClientRect().top / (section.offsetHeight - innerHeight), 0, 1);
+    // The strip glides after the scroll position, so it moves smoothly with a mouse wheel too
+    function tick(ms) {
+        const to = target(), k = last ? 1 - Math.exp(-Math.min(.1, Math.max(.001, (ms - last) / 1000)) * 8) : .13;
+        last = ms;
+        now = Math.abs(to - now) < .0002 ? to : now + (to - now) * k;
+        place(now);
+        raf = now === to ? 0 : requestAnimationFrame(tick);
+        if (!raf) last = 0;
+    }
+
+    function place(p) {
         const c = centers[0] + (centers[centers.length - 1] - centers[0]) * p;
         track.style.setProperty('--x', (innerWidth / 2 - c).toFixed(1) + 'px');
         shots.forEach((s, i) => {
             const d = (centers[i] - c) / step;
             const a = Math.min(Math.abs(d), 1.6);
-            s.style.setProperty('--ry', (clamp(d, -1.6, 1.6) * -24).toFixed(2) + 'deg');
+            s.style.setProperty('--ry', (clamp(d, -1.6, 1.6) * -20).toFixed(2) + 'deg');
             s.style.setProperty('--tz', (-a * 190).toFixed(1) + 'px');
             s.style.setProperty('--s', (1 - Math.min(a, 1) * .06).toFixed(3));
             s.style.setProperty('--b', (1 - Math.min(a, 1.4) * .45).toFixed(3));
@@ -43,11 +50,12 @@
             s.style.setProperty('--ox', d > 0 ? '0%' : '100%');
             s.style.setProperty('--z', String(100 - Math.round(a * 20)));
         });
-        const now = Math.round(p * (shots.length - 1));
-        if (now !== active) { active = now; count.textContent = pad(now + 1); }
+        const at = Math.round(p * (shots.length - 1));
+        if (at !== active) { active = at; count.textContent = pad(at + 1); }
         bar.style.setProperty('--wp', p.toFixed(4));
     }
-    const queue = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
+    const update = () => place(now = target());
+    const queue = () => { if (!raf) raf = requestAnimationFrame(tick); };
 
     if (!reduce) {
         section.classList.add('pinned');
