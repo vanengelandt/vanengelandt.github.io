@@ -39,7 +39,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://vanengelandt.net/#business", "name": "VanEngelandt.NET", "alternateName": "VanEngelandt Event Services", "url": "https://vanengelandt.net/", "logo": "https://vanengelandt.net/images/apple-touch-icon.png", "image": "https://vanengelandt.net/images/og-image.jpg", "description": "Independent lighting designer and show technician in Wevelgem, Belgium: lighting, laser and video design, previsualisation and live show operation for events.", "email": "info@vanengelandt.net", "vatID": "BE0671817248", "address": {"@type": "PostalAddress", "streetAddress": "Plaatsweg 17", "postalCode": "8560", "addressLocality": "Gullegem", "addressRegion": "West-Vlaanderen", "addressCountry": "BE"}, "areaServed": [{"@type": "Country", "name": "Belgium"}, {"@type": "Country", "name": "Netherlands"}, {"@type": "Country", "name": "France"}], "founder": {"@type": "Person", "name": "Peter Van Engelandt", "jobTitle": "Lighting designer"}, "knowsLanguage": ["nl", "en", "fr"], "sameAs": ["https://www.facebook.com/vanengelandt"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Lighting design and previsualisation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Show programming and operation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Laser design"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Video and media servers"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Technical production support"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Equipment consultancy and rental"}}]}}</script>
     <link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="css/site.css?v=f8088d54">
+    <link rel="stylesheet" href="css/site.css?v=2ee3adaf">
     <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js');</script>
     <style>
         /* ---------- Hero ---------- */
@@ -50,10 +50,9 @@
                 radial-gradient(ellipse 60% 45% at 50% 38%, rgba(201, 164, 92, .04), transparent 70%),
                 radial-gradient(ellipse 120% 60% at 50% 110%, rgba(138, 106, 44, .06), transparent 60%);
         }
-        .show-canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
         /* The truss and moving heads stay on screen behind the whole page while scrolling */
         .rig-canvas, .truss-canvas { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: -1; pointer-events: none; }
-        .truss-canvas { z-index: 59; }   /* over the page, under the menu */
+        .truss-canvas { z-index: 59; height: 210px; bottom: auto; }   /* over the page, under the menu */
         /* Colour buttons clamped to the right end of the truss */
         .rig-colors {
             position: fixed; z-index: 59; right: 12px; top: 86px;
@@ -76,6 +75,15 @@
             .rig-colors:not(.open) { background: none; border-color: transparent; }
             .rig-colors:not(.open) button:not([aria-pressed="true"]) { display: none; }
         }
+        /* The text comes up with the first lights: line by line, softly */
+        @media (prefers-reduced-motion: no-preference) {
+            .hero-inner > *:not(.logo-stage) { animation: light-up 1.3s cubic-bezier(.2, .6, .2, 1) backwards; }
+            .hero-inner > .eyebrow { animation-delay: .1s; }
+            .hero-inner > h1 { animation-delay: .25s; }
+            .hero-inner > .lead { animation-delay: .5s; }
+            .hero-inner > .hero-ctas { animation-delay: .7s; }
+        }
+        @keyframes light-up { from { opacity: 0; filter: blur(8px) brightness(.4); translate: 0 18px; } }
         .hero .depth { width: 100%; }
         .hero-inner { text-align: center; max-width: 920px; margin: 0 auto; transform-style: preserve-3d; }
         .hero-inner > * { transform-origin: 50% 0%; }
@@ -98,16 +106,16 @@
         .logo-word .hero-wordmark { position: relative; transform: translateZ(24px); }
         .logo-word .wlayer { position: absolute; inset: 0; pointer-events: none; transform: translateZ(calc(24px - var(--d) * 1.4px)); filter: brightness(.3) sepia(1) saturate(1.8) hue-rotate(-10deg); }
         .logo-tilt { transform-style: preserve-3d; transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .3s ease-out; }
-        .logo-3d { position: relative; transform-style: preserve-3d; animation: logo-float 11s ease-in-out infinite alternate; }
+        .logo-3d { position: relative; transform-style: preserve-3d; animation: logo-float 16s ease-in-out infinite alternate; }
         .logo-3d img { display: block; width: 100%; height: auto; }
-        .logo-3d .brand-logo { position: relative; transform: translateZ(24px); filter: brightness(.58) drop-shadow(0 0 40px rgba(201, 164, 92, .22)); }
+        .logo-3d .brand-logo { position: relative; transform: translateZ(24px); filter: brightness(.36) drop-shadow(0 0 40px rgba(201, 164, 92, .22)); }
         .logo-3d .logo-light { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; transform: translateZ(24.5px); }
         @media (prefers-reduced-motion: reduce) { .logo-3d .brand-logo { filter: brightness(.8) drop-shadow(0 0 40px rgba(201, 164, 92, .22)); } }
         .logo-3d .layer { position: absolute; inset: 0; pointer-events: none; transform: translateZ(calc(24px - var(--d) * 5px)); filter: brightness(.22) sepia(1) saturate(2.2) hue-rotate(-12deg); }
         @keyframes logo-float {
-            0%   { transform: rotateY(-20deg) rotateX(8deg) translateY(0); }
-            50%  { transform: rotateY(0deg) rotateX(-5deg) translateY(-10px); }
-            100% { transform: rotateY(20deg) rotateX(8deg) translateY(0); }
+            0%   { transform: rotateY(-11deg) rotateX(4deg) translateY(0); }
+            50%  { transform: rotateY(0deg) rotateX(-3deg) translateY(-6px); }
+            100% { transform: rotateY(11deg) rotateX(4deg) translateY(0); }
         }
 
         /* ---------- Mirror ball plugin teaser ---------- */
@@ -201,6 +209,10 @@
             background: radial-gradient(circle at var(--mx) var(--my), rgba(236, 217, 166, .14), transparent 55%);
         }
         .card::after { content: ""; position: absolute; left: 36px; right: 36px; top: 0; height: 1px; background: var(--gold-grad); opacity: .6; }
+        /* A spot passes over each card while it lands */
+        .js .card[data-3d]::before { opacity: clamp(0, var(--p) * var(--q) * 5, 1); }
+        .js .card[data-3d]:hover::before { opacity: 1; }
+        .card::after { transform: scaleX(var(--p, 1)); }
         .card:hover { border-color: var(--line); }
         .card:hover::before { opacity: 1; }
         .card .num { font-family: var(--display); font-stretch: var(--wide); font-weight: 700; font-size: .9rem; color: var(--gold); letter-spacing: .12em; }
@@ -322,7 +334,6 @@
     </div>
     <main>
         <section id="home" class="hero">
-            <canvas id="show-canvas" class="show-canvas" aria-hidden="true"></canvas>
             <div class="container depth">
                 <div class="hero-inner" data-hero-out>
                     <div class="logo-stage">
@@ -849,8 +860,8 @@
         }
     </script>
     <script src="js/i18n.js?v=055e6471"></script>
-    <script src="js/scroll3d.js?v=8bb88e5c"></script>
-    <script src="js/work.js?v=09a75aa4" defer></script>
-    <script src="js/lightshow.js?v=62e3d11e" defer></script>
+    <script src="js/scroll3d.js?v=cb17cad6"></script>
+    <script src="js/work.js?v=4bf012cf" defer></script>
+    <script src="js/lightshow.js?v=d0af3866" defer></script>
 </body>
 </html>
