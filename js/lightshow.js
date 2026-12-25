@@ -20,6 +20,7 @@
     // playing at that spot, behind whatever content is there.
     let aim = { x: 0, y: 0, w: 1, h: 1 };
     const LOGO_Z = 150, LASER_Z = 520;
+    const LENS = 15, headScale = () => RW < 700 ? 0.86 : 1;   // lens distance from the pivot of a head, and head size
 
     const clamp01 = x => x < 0 ? 0 : x > 1 ? 1 : x;
     const mix = (a, b, k) => a + (b - a) * k;
@@ -187,7 +188,7 @@ vec3 beams(vec3 c, vec3 d) {
         // Soft edge round a flat core, like a beam fixture; brighter when it points at the eye
         float body = exp(-q * q * 1.5) * (1. - smoothstep(1.5, 2.1, q));
         float I = 20. / (r * max(sqrt(den), .35)) * body;
-        I *= exp(-s / 2600.) * (1. - smoothstep(uO[i].w * .94, uO[i].w * 1.05, s));
+        I *= exp(-s / 2600.) * (1. - smoothstep(uO[i].w * .98, uO[i].w * 1.9, s));
         if (I > .002) { vec3 p = c + t * d; I *= .22 + 1.5 * haze(p) * haze(p) * 1.6; }
         // Lens: hot point with a wide, faint halo
         vec3 l = w - d * f; float L = length(l);
@@ -320,7 +321,9 @@ void main() {
 
     function measure() {
         dpr = Math.min(window.devicePixelRatio || 1, 2);
-        RW = window.innerWidth; RH = window.innerHeight;
+        // Measure the canvas itself: on phones 100vh is taller than the window while the address
+        // bar shows, and light drawn for the window height would then land below the fixtures
+        RW = rigCv.clientWidth || window.innerWidth; RH = rigCv.clientHeight || window.innerHeight;
         F = 1.15 * Math.max(RW, RH); trussY = RW < 1100 ? 96 : 104; floorY = RH + 14;
         if (topCv.width !== Math.round(RW * dpr) || topCv.height !== Math.round(TOP_H * dpr)) { topCv.width = Math.round(RW * dpr); topCv.height = Math.round(TOP_H * dpr); trussCv = null; }
         sizeRig();
@@ -337,7 +340,7 @@ void main() {
         const c = cueAt(t), { cue, prev, since } = c, show = look === 'show';
         const pk = cue.pf ? ease(since / cue.pf) : 1, rgbK = pick ? 0 : mix(prev.rgb || 0, cue.rgb || 0, ease(since / (cue.cf || 0.5)));
         const beams = heads.map(h => {
-            const lens = room(h.fx * RW, trussY + 22, 0);
+            const pivot = [h.fx * RW, trussY + 22, 0];
             let to, level, hit = null, col = colNow;
             if (show) {
                 const a = prev.pos(h), b = cue.pos(h), A = target(a), B = target(b);
@@ -351,8 +354,10 @@ void main() {
             } else {
                 to = target(LOOKS[look].pos(h, t)); level = LOOKS[look].dim(h);
             }
-            const dir = to.map((v, i) => v - lens[i]), len = Math.hypot(...dir);
-            return { h, lens, dir: dir.map(v => v / len), len, level: level * lookFade, hit, col };
+            // The head turns around its pivot and the beam leaves from the lens at the front of it
+            const way = to.map((v, i) => v - pivot[i]), far = Math.hypot(...way), dir = way.map(v => v / far);
+            const lens = pivot.map((v, i) => v + dir[i] * LENS * headScale()), len = far - LENS * headScale();
+            return { h, lens, dir, len, level: level * lookFade, hit, col };
         });
         const ups = show ? floor.map(s => {
             const lv = mix(prev.floor, cue.floor, ease(since / (cue.ff || 0.6)));
@@ -448,7 +453,7 @@ void main() {
         if (!trussCv) bakeTruss();
         tctx.drawImage(trussCv, 0, 0, RW, TOP_H);
 
-        const s = RW < 700 ? 0.86 : 1;
+        const s = headScale();
         for (const b of st.beams) {
             const x = b.h.fx * RW, y = trussY + 22, lv = Math.min(1, b.level);
             const flat = Math.max(0.3, Math.hypot(b.dir[0], b.dir[1])), ang = Math.atan2(b.dir[1], b.dir[0]) - Math.PI / 2;
@@ -465,7 +470,7 @@ void main() {
             tctx.beginPath(); tctx.roundRect(-14.5, -13, 4.5, 18, 2); tctx.roundRect(10, -13, 4.5, 18, 2); tctx.fill();
             // Head, shortened when it points towards or away from the viewer
             tctx.rotate(ang);
-            const front = 15 * flat, back = -11 * flat, body = tctx.createLinearGradient(-9.5, 0, 9.5, 0);
+            const front = LENS * flat, back = -11 * flat, body = tctx.createLinearGradient(-9.5, 0, 9.5, 0);
             body.addColorStop(0, '#0c0b09'); body.addColorStop(0.3, '#575044'); body.addColorStop(0.6, '#26221c'); body.addColorStop(1, '#070605');
             tctx.fillStyle = body;
             tctx.beginPath(); tctx.moveTo(-7, back); tctx.quadraticCurveTo(0, back - 5, 7, back); tctx.lineTo(9.5, front); tctx.lineTo(-9.5, front); tctx.closePath(); tctx.fill();
