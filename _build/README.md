@@ -28,4 +28,4 @@ The address, VAT number, IBAN and email are written at the top of `_build/check.
 
 # Photo in "About"
 
-Replace `images/about/peter-at-the-desk-1200.jpg` (1200x1500) and `peter-at-the-desk-700.jpg` (700x875). Remove the location data from a phone photo first.
+Replace `images/about/peter-event-services-1200.jpg` (1200x1500) and `peter-event-services-700.jpg` (700x875). Remove the location data from a phone photo first. Give a new photo a new file name, here and in `index.html`, or phones may keep showing the old one.
